@@ -1,0 +1,3 @@
+* -text
+base/dist/assets/** linguist-vendored
+base/vendor/** linguist-vendored

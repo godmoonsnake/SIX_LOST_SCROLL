@@ -1,0 +1,24 @@
+/node_modules/
+/Nalanda Edition/
+/Six Lost Scrolls/
+/NalandaSource/evidence/
+/NalandaSource/*.jpg
+/NalandaSource/*.exe
+/NalandaSource/launcher-preview.png
+/NalandaSource/proof-*/
+/NalandaSource/Checked*/
+/NalandaSource/ZipCheck/
+/battery-*/
+/i7-check-*/
+/debug.log
+*.tmp
+.env
+.env.*
+Thumbs.db
+.DS_Store
+/Six Lost Scrolls runtime/
+/releases/R8.zip
+/setup-*/
+*.pdf
+*.mp4
+*.mjpg

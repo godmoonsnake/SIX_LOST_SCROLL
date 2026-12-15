@@ -1,0 +1,53 @@
+[
+  {
+    "name": "gorge",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Single widescreen 16:9 full bleed illustration, no collage. Gameplay background ONLY. No people or animals, no buildings, no paths, absolutely no bridges, no platforms. Side view into vast deep misty blue green rainforest chasm of Meghalaya with countless slender white cascading waterfalls and deep luminous atmospheric perspective. Ancient mossy twisting fig tree frames far left and upper left corner, tiny orchid highlights. Open airy teal center and right for overlaying gameplay.",
+    "src": "gorge.png",
+    "runtime": "assets/meghalaya/gorge.webp"
+  },
+  {
+    "name": "falls",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Single widescreen 16:9 full bleed illustration, no collage. Environment only. Front elevation close view of a dark rugged wet blue slate cliff in Meghalaya rainforest, cascades of brilliant white water tumbling down both side edges, moss, ferns and orchids, clear dark textured rain-slick rock face across central seventy percent for gameplay. No people, no platforms, no structures.",
+    "src": "falls.png",
+    "runtime": "assets/meghalaya/falls.webp"
+  },
+  {
+    "name": "keeper",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Single widescreen 16:9 full bleed illustration, no collage. Story cinematic medium shot. Meera in teal with flowing red scarf kneels beside a Khasi boy age ten in mustard shirt carefully tying young fig roots to bamboo guides across a forest stream. His smiling elderly grandmother in crimson checked shawl watches. Misty Meghalaya rainforest and living root bridge, warm sunlight shafts.",
+    "src": "keeper.png",
+    "runtime": "assets/meghalaya/keeper.webp"
+  },
+  {
+    "name": "blaze",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Single widescreen 16:9 full bleed illustration, no collage. Action cinematic dramatic wide shot. Meera in teal red scarf in foreground turns in horror as the mysterious Lieutenant in indigo coat and smooth silver half mask on distant cliff flees from flames engulfing one end of a huge woven living root footbridge over rainforest gorge in pouring rain. Orange sparks.",
+    "src": "blaze.png",
+    "runtime": "assets/meghalaya/blaze.webp"
+  },
+  {
+    "name": "patience",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Single widescreen 16:9 full bleed illustration, no collage. Cinematic closeup. Meera in teal red scarf reverently reaches for a floating golden scroll glowing emerald inside a gigantic ancient hollow fig tree, twisting roots curling around the edges like hands. Her small black myna bird yellow beak flies beside her. Magical fireflies, luminous green mist. Only Meera and bird.",
+    "src": "patience.png",
+    "runtime": "assets/meghalaya/patience.webp"
+  }
+]

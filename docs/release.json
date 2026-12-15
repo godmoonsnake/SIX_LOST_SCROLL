@@ -1,0 +1,28 @@
+{
+  "errors": [],
+  "console": [],
+  "failed": [],
+  "scenes": [],
+  "checks": [
+    "Start new game",
+    "Hampi wrong sequence and Chotu",
+    "Post-fight transition, jump, slide, pause and retry",
+    "Timed run, finish, saved rewards, reunion",
+    "Reload keeper and reunion"
+  ],
+  "initial": "Sound on\nPause Ⅱ\nJOURNAL LANE\n0 / 6 scrolls\nMap M\nJournal Tab\nEmote G\nChotu H\nDadu’s study E\nChotu • Next stop • Hampi in Karnataka",
+  "chotu": "Chotu · You had the right sounds, but their order changed. The first difference was on beat 1. Listen to the pair of sounds around the first change, then hum them back.\n\nAnother approach\nObserveActRecall",
+  "perf": {
+    "pauses": 0,
+    "seconds": 59.995299999999624,
+    "one": true,
+    "two": true,
+    "label": "0:00　 •　12 / 12 pages ",
+    "text": "The Last Library\n\nAll three seals are open. Dadu is waiting inside.\n\nKeeper of Dawn outfit equipped • Starweave scarf earned\n6 / 6 keys · 12 / 12 pages · 0 stumbles\nFlawless run ✦ Eclipse outfit · Golden Chotu · Dadu’s diary\n\nReunite with DaduDadu’s diaryRun again",
+    "frames": 13843,
+    "fps": 230.73474088803766,
+    "p99": 10,
+    "max": 33.29999999999927,
+    "over50": 0
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "kalari",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 wide full bleed scenery ONLY for gameplay. Side view inside traditional Keralan kalari hall. Empty ochre sand training floor fills bottom 32%, flat unobstructed horizontal ground. Open timber roof, slanting sun rays, brass lamps, garlands, red roof rafters, rear openings show lush green palms and emerald backwaters. Empty. No people, no game props, no HUD.",
+    "src": "kalari.png",
+    "runtime": "assets/kerala/kalari.webp"
+  },
+  {
+    "name": "regatta",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Cinematic 16:9 wide full bleed game background for a rear-view Kerala snakeboat race. Empty broad tranquil shimmering blue backwater river in Alappuzha, Kerala, India, looking straight down river with horizon at one quarter from top. Wide open water covers entire bottom three quarters, NO boats. Dense tropical coconut palms on both banks, tiny crowds and festival umbrellas and colorful flags, bright dynamic sunny blue sky and mountains.",
+    "src": "regatta.png",
+    "runtime": "assets/kerala/regatta.webp"
+  },
+  {
+    "name": "deck",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed sunset lake in Kerala as a 2D side-view game arena. Show one enormous long traditional black Kerala snake boat in exact side profile spanning edge to edge across foreground. Broad empty flat dark wood deck top horizontal at 77% screen height for characters to stand on, high curled prow with fine gold trim only at far right edge, bow spray and waves below. Cinematic orange and purple sunset, silhouetted coconut palms reflected in water. No people anywhere.",
+    "src": "deck.png",
+    "runtime": "assets/kerala/deck.webp"
+  },
+  {
+    "name": "crew",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. True transparent background. One isolated Kerala racing snakeboat travelling away from viewer seen directly from BEHIND and elevated looking down the length of the boat. Tall narrow portrait composition, symmetrical taper to the top. Whole wooden boat fits frame. Dense double line of 20 Indian rowers seen from behind, white dhotis and headbands, paddles on both sides. The girl in teal red scarf is standing at the back, near viewer. Rich black and gold carved wood. No water, no shadow.",
+    "src": "crew.png",
+    "runtime": "assets/kerala/crew.webp"
+  },
+  {
+    "name": "stance",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Transparent background sprite atlas, 2x2 equal cells, square artboard, four individual full body separate poses of Meera the same girl in teal tunic, red scarf, dark pants and brown boots facing RIGHT for a stylized nonlethal sport contest. Each pose centered in each quadrant and fully visible with padding. Top left athletic guard stance, top right both forearms raised in block, bottom left dynamic open palm strike, bottom right high kick. No ground or shadows.",
+    "src": "stance.png",
+    "runtime": "assets/kerala/stance.webp"
+  },
+  {
+    "name": "opponents",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Transparent 2x2 sprite atlas square canvas. Four separate full length sports poses centered within equal quadrants with ample padding. All characters face LEFT. ONLY TWO NEW characters. Top left a strong elderly Indian woman master Gurukkal Amma, grey bun, white and gold Kerala wrap trousers, maroon blouse, ready stance. Top right same woman in a dynamic forward stance one arm out. Bottom left formidable muscular adult Indian boat captain, red headband, dark beard, cream dhoti, maroon vest, ready stance. Bottom right same man in dynamic forward stance one arm out. No girl. No shadow or ground.",
+    "src": "opponents.png",
+    "runtime": "assets/kerala/opponents.webp"
+  },
+  {
+    "name": "strength",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Wide cinematic 16:9 closeup on a festival jetty after Kerala snakeboat race. Meera on left receiving a gold scroll wrapped in red silk from elderly Indian woman martial arts master, warm smile, silver hair in a tight bun, dark red blouse and cream gold sari on right. Both faces visible in upper half, golden glowing reward in center. Kerala snakeboat crews cheering on river, coconut palms and flags in background. Confetti, brilliant late afternoon sun.",
+    "src": "strength.png",
+    "runtime": "assets/kerala/strength.webp"
+  }
+]

@@ -1,0 +1,752 @@
+{
+  "revision": 1,
+  "owner": "The Six Lost Scrolls project",
+  "status": "A2–A5 internal review",
+  "rights": "Distribution review pending. Opening dialogue supplied by the team via Google Flow.",
+  "culturalReviewer": null,
+  "credit": "See story.json credits",
+  "coordinates": "layout.json logical pixels. frames.json native pixel rectangles and normalized pivots. motion.json clip tags and socket offsets.",
+  "edits": "Native PNG atlases, WebP conversions, icon extraction, synthesized audio and runtime encodes.",
+  "items": [
+    {
+      "id": "hampi.action.json",
+      "path": "action.json",
+      "sha256": "28b6062597c9caddbd8539d9d0817cbaca4421e430bd983b8770aac1073e86a6",
+      "bytes": 6447,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.action.png",
+      "path": "action.png",
+      "sha256": "5ed9c547e3afd5bceaf1c2080a257e699047940a369519734eabc6b0a9445910",
+      "bytes": 1451061,
+      "width": 1246,
+      "height": 1263,
+      "hasAlpha": true,
+      "prompt": "action",
+      "frames": [
+        "stand",
+        "watch",
+        "blink",
+        "listen",
+        "takeoff",
+        "jump",
+        "fall",
+        "land",
+        "grab",
+        "climb",
+        "slide",
+        "roll",
+        "interact",
+        "hurt",
+        "echo",
+        "celebrate"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.arches.webp",
+      "path": "arches.webp",
+      "sha256": "883aa120b531ba83e4af4801e2e76ea0bb946650991e5d5483a4017995778e62",
+      "bytes": 616688,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": true,
+      "prompt": "arches",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.audio.break.wav",
+      "path": "audio/break.wav",
+      "sha256": "a0b0a8502c131348010f609bc534ce41e4a76b8388fbb9e1ce09e272aba9ac58",
+      "bytes": 78764,
+      "duration": 0.82,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.bull.wav",
+      "path": "audio/bull.wav",
+      "sha256": "d8e5693997ba31533f83e910d2e2fbd4554447be4a015777a5f2b7ee78ae2206",
+      "bytes": 124844,
+      "duration": 1.3,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.chase.ogg",
+      "path": "audio/chase.ogg",
+      "sha256": "9877d9531548ae3c9b3c54726dcd987011e4d754da151ff10493a8f96ad3ab6e",
+      "bytes": 45194,
+      "duration": 12.8,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.chotu-3.wav",
+      "path": "audio/chotu-3.wav",
+      "sha256": "89b445630bd1e8b55b36650b5a69875d311062a4c00391cc5aa0b616c7a856c9",
+      "bytes": 187244,
+      "duration": 1.95,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.chotu-4.wav",
+      "path": "audio/chotu-4.wav",
+      "sha256": "42c8a5375e7ecb3aad3f655183888204c49bfb89bf06ad1ebff275ec173f0c21",
+      "bytes": 249644,
+      "duration": 2.6,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.chotu-5.wav",
+      "path": "audio/chotu-5.wav",
+      "sha256": "352099f6ab2ada48145dddfd97682c511cb0a061db044733c60be091a9ecdc06",
+      "bytes": 312044,
+      "duration": 3.25,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.cues.json",
+      "path": "audio/cues.json",
+      "sha256": "3da9ad23e7ca449d2bfaceb9904f3f6741d0de21a4e48f8bf49633c7db8d698d",
+      "bytes": 4080,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.audio.dadu-temp.wav",
+      "path": "audio/dadu-temp.wav",
+      "sha256": "a4093f0336cc654e4c8b03698fcef38cff9c28bc10777c1bf4bc7b1eed183956",
+      "bytes": 1636154,
+      "duration": 18.55,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py"
+    },
+    {
+      "id": "hampi.audio.door.wav",
+      "path": "audio/door.wav",
+      "sha256": "3d15ac54138528cc86948652f11675ead6ce8bbec886985c0ad34bb7e30e94ed",
+      "bytes": 187244,
+      "duration": 1.95,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.echo.wav",
+      "path": "audio/echo.wav",
+      "sha256": "11e58ff4942ca1a04b2bb4be7bcf8df0ce6c10e88cb70c67814882b0dc7ae2cf",
+      "bytes": 136364,
+      "duration": 1.42,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.elephant.wav",
+      "path": "audio/elephant.wav",
+      "sha256": "da5a0b951c31109ae916dae873619ca216361dbb004b2a927cd037bc75b41ca3",
+      "bytes": 124844,
+      "duration": 1.3,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.explore.ogg",
+      "path": "audio/explore.ogg",
+      "sha256": "0a80c9e6b762db38dd97c5bb26592fb08c15661769989088450395ada7c104cb",
+      "bytes": 53463,
+      "duration": 20,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.hum-bull.wav",
+      "path": "audio/hum-bull.wav",
+      "sha256": "67631d1c26111121cd26733cc3132c8b21c72fe0cfdd19d27f5f59ffb061b9f9",
+      "bytes": 49964,
+      "duration": 0.52,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.hum-elephant.wav",
+      "path": "audio/hum-elephant.wav",
+      "sha256": "a3e71168941d1eb1e8875e3f9c288a55b04e09263ea08d6e8e968168f34b2447",
+      "bytes": 49964,
+      "duration": 0.52,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.hum-lion.wav",
+      "path": "audio/hum-lion.wav",
+      "sha256": "bf653f02dd17770b3e20e1797810aa3f53bd426f29c67da28cc9fb6e62520576",
+      "bytes": 49964,
+      "duration": 0.52,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.hum-peacock.wav",
+      "path": "audio/hum-peacock.wav",
+      "sha256": "efee3bb594855b15759610fc9dc4408c0f4dee42a524b185ce86bca682c43267",
+      "bytes": 49964,
+      "duration": 0.52,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.jump.wav",
+      "path": "audio/jump.wav",
+      "sha256": "29d3d5b91a4cc6fde96cee3f633fc50c058f966d52a671a55fbc1ed5712b53b1",
+      "bytes": 30764,
+      "duration": 0.32,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.land.wav",
+      "path": "audio/land.wav",
+      "sha256": "beeae3020a8050a5999da92a024339a6955ceaf75f9c8108246d27d53700e3c3",
+      "bytes": 42284,
+      "duration": 0.44,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.lion.wav",
+      "path": "audio/lion.wav",
+      "sha256": "f16881245044ab29879e9e1a9e8934f3c477462895d3f136ad54408c03b4a3e8",
+      "bytes": 124844,
+      "duration": 1.3,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.peacock.wav",
+      "path": "audio/peacock.wav",
+      "sha256": "07e6ef81681fb3b243d6c1d2039afa05d4b63a8c06e6d5dc67cbd134493befb0",
+      "bytes": 124844,
+      "duration": 1.3,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.retry.wav",
+      "path": "audio/retry.wav",
+      "sha256": "118cda2abe99e3137336df7875a714187a28e613b608ab2ee9076374b1d2f9cd",
+      "bytes": 36524,
+      "duration": 0.38,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.reward.wav",
+      "path": "audio/reward.wav",
+      "sha256": "f21cfd9ba4f0c9ba362168357eee8af9958654d14de0f66dfcb56bcf08ac5ae2",
+      "bytes": 249644,
+      "duration": 2.6,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.slide.wav",
+      "path": "audio/slide.wav",
+      "sha256": "b8a4941b90f053edf210763c689c67e909adbd8a1df3b4aa8ee793e26d4557d0",
+      "bytes": 48044,
+      "duration": 0.5,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.step-a.wav",
+      "path": "audio/step-a.wav",
+      "sha256": "a39f9350452dce6135db5a3661acb795e90e0ec6516f73cb55b0b7169902fb53",
+      "bytes": 19244,
+      "duration": 0.2,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.step-b.wav",
+      "path": "audio/step-b.wav",
+      "sha256": "3f61516991f4f2dc17ec77571f74d59f0280e17b5c0497e83003c97f6f0086fb",
+      "bytes": 18284,
+      "duration": 0.19,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.stone.wav",
+      "path": "audio/stone.wav",
+      "sha256": "e7ffa8f31ac30b68b37fa9a72ce129e1d54a92af7ac2b29877e8f29160afe68a",
+      "bytes": 158444,
+      "duration": 1.65,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.ui.wav",
+      "path": "audio/ui.wav",
+      "sha256": "408ddec76edfb54e0f2a4f2c9cc7d00b940baf69adeb4550d4924979c1c27772",
+      "bytes": 12524,
+      "duration": 0.13,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.audio.wind.ogg",
+      "path": "audio/wind.ogg",
+      "sha256": "95466727a762c8b82810a86b2ea9bbd2027e8a1663f4c8f65b0f2ad1e739b556",
+      "bytes": 94968,
+      "duration": 12,
+      "origin": "Original procedural audio, production/score.py"
+    },
+    {
+      "id": "hampi.bazaar.webp",
+      "path": "bazaar.webp",
+      "sha256": "e633f38009745ba6c1bb92daa0d158087ad65781997d5165d316ce5ff03b82f0",
+      "bytes": 771896,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "bazaar",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.cast.json",
+      "path": "cast.json",
+      "sha256": "17e24fd65ec8dae1f7878e465299bdb57a13337e43df05d23f0c25e7649e233d",
+      "bytes": 3302,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.cast.png",
+      "path": "cast.png",
+      "sha256": "00e6628cbe92f0825ed7a5165759e1dab9e9ed3f0c298305055870323558393b",
+      "bytes": 1275145,
+      "width": 1774,
+      "height": 887,
+      "hasAlpha": true,
+      "prompt": "cast",
+      "frames": [
+        "guideIdle",
+        "guideSpeak",
+        "guideShow",
+        "guidePoint",
+        "perch",
+        "up",
+        "down",
+        "sing"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.chariot.webp",
+      "path": "chariot.webp",
+      "sha256": "0ebc92ffcbc3873c9597de5e16094b0cb9e6728ad5d2686a3ba8bf78588c5c82",
+      "bytes": 799180,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "chariot",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.corridor.webp",
+      "path": "corridor.webp",
+      "sha256": "75cdbc964b85b3f0cfc5deee49d6554c31e20e49a9d2983c7c37c37578fde978",
+      "bytes": 794430,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "corridor",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.dadu.txt",
+      "path": "dadu.txt",
+      "sha256": "0d967ebb693ca6f93ddb7cd350642d9e761001e47be29ba1c4065dbfdabdffcb",
+      "bytes": 194,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.frames.json",
+      "path": "frames.json",
+      "sha256": "0259a8aba3c17072dbff161bcd6b8a9dc768ddf7980f58f24adec2fc207adcfa",
+      "bytes": 11681,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.glow.svg",
+      "path": "glow.svg",
+      "sha256": "ec6d5f74a31576a6f25c99d1b178ba2b8117a699e5ff7cc8cfea94d03b680f41",
+      "bytes": 298,
+      "width": 128,
+      "height": 128,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.hall.webp",
+      "path": "hall.webp",
+      "sha256": "1be8f803e13c3ae92701c3912cedf7a4b1c5826427101aa755a15578199d7b14",
+      "bytes": 654784,
+      "width": 1671,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "hall",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.heart.svg",
+      "path": "heart.svg",
+      "sha256": "113034584576275a39f4feb849a6a898c43970933fbd0575916c74c4ef52440e",
+      "bytes": 191,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.icon.png",
+      "path": "icon.png",
+      "sha256": "e35535689b79fa853e0d5c4a818331624921f60b1415256df81dc5308cde4d9f",
+      "bytes": 161455,
+      "width": 256,
+      "height": 256,
+      "hasAlpha": true,
+      "prompt": "portraits",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.interface.css",
+      "path": "interface.css",
+      "sha256": "84d3e5eed5763da0e2799d84e7e250c5a09571b550e17273c1a78f02c0ac231a",
+      "bytes": 1323,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.journal.webp",
+      "path": "journal.webp",
+      "sha256": "e0a2acf94d7a658ffe806620cf50d2c790d2852c455fd902711a4d02f63c38bb",
+      "bytes": 527352,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "journal",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.landing.svg",
+      "path": "landing.svg",
+      "sha256": "4d3a283bf913d612f6c27f226ec510d668ab70eaabeffd4ec01037e63cf59377",
+      "bytes": 171,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.layout.json",
+      "path": "layout.json",
+      "sha256": "a826da448e333ee321dbfcc3ed646442db525e8454bc53d862518e21d4913291",
+      "bytes": 1759,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.motion.json",
+      "path": "motion.json",
+      "sha256": "711a2815a54d8ae36f63a638d06001a4616f53e54c1c45cbdbe7318e767e2719",
+      "bytes": 3402,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.passage.webp",
+      "path": "passage.webp",
+      "sha256": "533da814c87a591d168021ae0451a67dbf89b3b1d0560cc73bada692340540bb",
+      "bytes": 805692,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "passage",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.pause.svg",
+      "path": "pause.svg",
+      "sha256": "e071dcf60e27c13e6f5a64f7246837a5c9b618be1d192739629703c5ea358e5f",
+      "bytes": 179,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.pin.svg",
+      "path": "pin.svg",
+      "sha256": "9c04b1563cbbe203f2a0c639aefaab819cfb639a545be631db870d1d96dd9003",
+      "bytes": 210,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.play.svg",
+      "path": "play.svg",
+      "sha256": "ef8a8b6a74090bbce2cda19036ad16de3204dcad6066e129388562d770e5a34f",
+      "bytes": 165,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.portraits.json",
+      "path": "portraits.json",
+      "sha256": "e0476e099f89d8b48c61ab1e730362db60311e59801aa37b1ec405eb0fef199e",
+      "bytes": 1726,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.portraits.png",
+      "path": "portraits.png",
+      "sha256": "cab996b5866122f0907226ff9180a571bbae61705048a467e6bdfce599047237",
+      "bytes": 2089714,
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "prompt": "portraits",
+      "frames": [
+        "meeraFace",
+        "guideFace",
+        "birdFace",
+        "icon"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.relics.json",
+      "path": "relics.json",
+      "sha256": "a012d4cb6761863f17003f1d9268b284a6d31302ee3c88ed28420a3892177a32",
+      "bytes": 6468,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.relics.png",
+      "path": "relics.png",
+      "sha256": "fdf05cf3cfdaf63a3aac31d09e966c2eadbbd1eb6cbf6e25120e95d7fdde9369",
+      "bytes": 2170200,
+      "width": 1261,
+      "height": 1247,
+      "hasAlpha": true,
+      "prompt": "relics",
+      "frames": [
+        "amber",
+        "violet",
+        "sapphire",
+        "emerald",
+        "elephant",
+        "peacock",
+        "lion",
+        "bull",
+        "wheelA",
+        "wheelB",
+        "hub",
+        "boulder",
+        "door",
+        "cracked",
+        "scroll",
+        "key"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.rest.json",
+      "path": "rest.json",
+      "sha256": "5eead6fc31da22577bbb1841f5ace5d873b578637d96e095c69bd8585e7bf6a3",
+      "bytes": 2502,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.rest.png",
+      "path": "rest.png",
+      "sha256": "6e1e68dbe248ba44a8414525f09816a64515a1aef5b5cb92f00fddde21333509",
+      "bytes": 1722748,
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "prompt": "rest",
+      "frames": [
+        "idle1",
+        "idle2",
+        "idle3",
+        "idle4",
+        "idle5",
+        "idle6"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.run.json",
+      "path": "run.json",
+      "sha256": "3365a6164a752564c8d9c0bcea7e1be73c60a65eee182a1783b1997a3dd958f0",
+      "bytes": 3279,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.run.png",
+      "path": "run.png",
+      "sha256": "2dd8ee005065c6c5a5d58ec0818c42edf510317253edbd93fd5906c66da7587a",
+      "bytes": 1302732,
+      "width": 1774,
+      "height": 887,
+      "hasAlpha": true,
+      "prompt": "run",
+      "frames": [
+        "run1",
+        "run2",
+        "run3",
+        "run4",
+        "run5",
+        "run6",
+        "run7",
+        "run8"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.scout.webp",
+      "path": "scout.webp",
+      "sha256": "c3c40364957d5d40a238c63f3730a1aaa1ef62a7f7b1686c0646b7fb70bf1de8",
+      "bytes": 41888,
+      "width": 280,
+      "height": 420,
+      "hasAlpha": true,
+      "prompt": "scout",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.sentinel.webp",
+      "path": "sentinel.webp",
+      "sha256": "d4235c290748685ed4b72a07e6d335f82dfe89106b5bb3154c6c1202a5d39684",
+      "bytes": 247460,
+      "width": 720,
+      "height": 720,
+      "hasAlpha": true,
+      "prompt": "sentinel",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.shelf.svg",
+      "path": "shelf.svg",
+      "sha256": "519b5d5808232bc8ec6c10aaf57b035f2c4c3a2fdd2e4a46cd0337e5764d6c01",
+      "bytes": 197,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.star.svg",
+      "path": "star.svg",
+      "sha256": "aa75310fda3d45107360dcc133780bf349eb450d7c70bb7e693b7ef9d96296e4",
+      "bytes": 194,
+      "width": 64,
+      "height": 64,
+      "hasAlpha": true,
+      "origin": "Project-authored text, metadata or UI"
+    },
+    {
+      "id": "hampi.story.json",
+      "path": "story.json",
+      "sha256": "53c072d187dcf3d814b868c1eb30b0e6c2b2290e0f5af41a63b355ab2eaab26d",
+      "bytes": 4070,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.story.webp",
+      "path": "story.webp",
+      "sha256": "6b9a22413348ffb8bed91cf39087d4284e59f9dac1f520ef7926925a5db7787e",
+      "bytes": 788846,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "story",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.tiles.json",
+      "path": "tiles.json",
+      "sha256": "f9e067ff00bf04697ea09581b7f17f7cec1c801fe9753daf7b2a3d031141f045",
+      "bytes": 3680,
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.tiles.png",
+      "path": "tiles.png",
+      "sha256": "cb1510f510ddf256e15a84cb879a234f52c0a716c418ef84ae9947c6214b79e8",
+      "bytes": 1694996,
+      "width": 1261,
+      "height": 1247,
+      "hasAlpha": true,
+      "prompt": "tiles",
+      "frames": [
+        "left",
+        "floor",
+        "right",
+        "beam",
+        "debris",
+        "vine",
+        "column",
+        "banana",
+        "bush"
+      ],
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "id": "hampi.vista.webp",
+      "path": "vista.webp",
+      "sha256": "071986df4a7437340dba4c49d4f0dc762b4ec7678377f6e3a1f3bf13b5776050",
+      "bytes": 467158,
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "prompt": "vista",
+      "origin": "OpenAI built-in image generation, see art-direction/hampi/prompts.json"
+    },
+    {
+      "path": "audio/question.wav",
+      "id": "hampi.audio.question.wav",
+      "sha256": "2d12323d2e17832c7481a3b54d609627f252063ba310d75af65e1e1e413124ba",
+      "bytes": 222308,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 2.52
+    },
+    {
+      "path": "audio/reflection.wav",
+      "id": "hampi.audio.reflection.wav",
+      "sha256": "2ee1eba9ba9cd3f1392b72d36890903c32c07db6c75204ca1e1307d2e34c867e",
+      "bytes": 211724,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 2.4
+    },
+    {
+      "path": "audio/resolve.wav",
+      "id": "hampi.audio.resolve.wav",
+      "sha256": "4defa74aef68956ba19f45433b5fac318620ac1e30d040b68a443ad2921c6196",
+      "bytes": 671300,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 7.6106
+    },
+    {
+      "path": "audio/mynah.wav",
+      "id": "hampi.audio.mynah.wav",
+      "sha256": "efe4149fe31b595d7b9021f0c04a350339c79a88fcc8f07c85076f62ecd6fec8",
+      "bytes": 345788,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 3.92
+    },
+    {
+      "path": "audio/couriers.wav",
+      "id": "hampi.audio.couriers.wav",
+      "sha256": "d3e1a11e5e53962a6b82594ab63a91c8a165a30a460a86a3ff9ca96f23048c6c",
+      "bytes": 522188,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 5.92
+    },
+    {
+      "path": "audio/promise.wav",
+      "id": "hampi.audio.promise.wav",
+      "sha256": "92e2019df7c4288c3870dd4fa64b05c41c9b9cb7c919f469291f1d5fcc55519e",
+      "bytes": 317564,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 3.6
+    },
+    {
+      "path": "audio/radio.wav",
+      "id": "hampi.audio.radio.wav",
+      "sha256": "a229af20b8d72a8deeea5d8e1d967d20d07564b3cc041bed719ce2b30c2cd30a",
+      "bytes": 208196,
+      "origin": "Google Flow, user-supplied dialogue. Edited with production/flow_dialogue.py",
+      "duration": 2.36
+    }
+  ]
+}

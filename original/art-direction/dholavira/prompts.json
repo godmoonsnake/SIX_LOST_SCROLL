@@ -1,0 +1,72 @@
+[
+  {
+    "name": "rann",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Wide 16:9 full-bleed clean gameplay background. Travel to Dholavira, ancient Harappan ruins in the white salt Rann of Kutch, Gujarat. Change the architecture completely. Side-on orthographic view, warm sandstone dry stacked block walls, square bastions and massive dry stone stepped reservoirs with blue water in distance, salt white plains distant mountains, huge pale blue sky, amber sun. Side scrolling level, flat horizontal walkable continuous sandstone platform at 80% height, dark rock below. Arid dramatic light, no domes or classical temple details. No people, no silhouettes or objects on the path.",
+    "src": "rann.png",
+    "runtime": "assets/dholavira/rann.webp"
+  },
+  {
+    "name": "tanks",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Landscape 16:9 game background painting from directly above looking down onto the ruins at Dholavira, a broad field of rectangular golden brown ancient dry stone low foundations in a grid of sunlit streets, tiny scrub tufts and deep shadows, warm ochre, real rock textures. Straight vertical top down NOT isometric. One large deep turquoise blue reservoir at the left edge of the composition. Scattered date palms along edges only. No characters, no grid overlays.",
+    "src": "tanks.png",
+    "runtime": "assets/dholavira/tanks.webp"
+  },
+  {
+    "name": "arrival2",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. One single widescreen 16:9 narrative film close-up. The same girl Meera with red scarf teal tunic and long black braid facing right on left side, her myna Chotu on shoulder, greeted by a NEW character Rukhsana an energetic Indian teenage girl with a warm smile and nose stud in maroon Kutch mirrorwork embroidered blouse with saffron dupatta loosely covering her hair, on right side. Rukhsana points to stepped stone reservoirs deep below the ruined stone walls of ancient Dholavira in Gujarat, massive white salt desert stretching into brilliant blue distance with camel standing in background. Amber sunset. No elderly man. Characters from knees up.",
+    "src": "arrival2.png",
+    "runtime": "assets/dholavira/arrival2.webp"
+  },
+  {
+    "name": "seals",
+    "refs": [],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. True transparent PNG. Square asset atlas of exactly FOUR separate SQUARE Indus valley terracotta seals, in a precise 2x2 grid, equally sized and evenly spaced with transparent padding between every tile. Face on, individual weathered warm ochre square stones with beveled edges. Each face has a single bold deep brown incised emblem highlighted in gold. Top left ancient Harappan unicorn-like bovine with ONE long straight horn in profile. Top right powerful humped zebu bull in profile with TWO upward curved horns. Bottom left an Asian elephant in profile. Bottom right a group of three angular Indus-inspired pictographic marks fish, fork, diamond, entirely fictional. NO writing or other symbols on animal tiles. No scenery.",
+    "src": "seals.png",
+    "runtime": "assets/dholavira/seals.webp"
+  },
+  {
+    "name": "river",
+    "refs": [
+      "hampi"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Wide 16:9 videogame clean background side view underwater swimming level. Submerged ancient Harappan golden sandstone stepped ruins in bottom third at Dholavira. Crystal luminous cyan and teal water with rays dancing through from rippling surface near the top. Dark stone ledges on left and right edges, surreal turquoise shaded depths, intricate block masonry, tiny air bubbles. No creatures or characters, no temples. Central expanse of clear open water.",
+    "src": "river.png",
+    "runtime": "assets/dholavira/river.webp"
+  },
+  {
+    "name": "riverscroll",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Landscape cinematic 16:9 victory film still. Moonlit Dholavira stepped sandstone reservoir at dusk in ancient Gujarat, the exact girl Meera in teal tunic red scarf and long braid at left kneeling at the water, a radiant magical BLUE rolled palm leaf scroll tied with gold cord rising out of the reservoir water, surrounded by glittering particles and ripples, warm light on her amazed face. Large moon and a tiny mysterious masked female silhouette on the wall in distance, the little myna bird flying. No other characters.",
+    "src": "riverscroll.png",
+    "runtime": "assets/dholavira/riverscroll.webp"
+  },
+  {
+    "name": "swimmer",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Transparent PNG landscape 2:1 atlas. A strict two rows by two columns 2x2 grid of FOUR fully visible isolated sprites, with clear transparent padding. The exact Meera in teal tunic red scarf boots and braid from reference swimming underwater to the RIGHT in side profile. All 4 figures are horizontal, head to right, feet left, entire body. Four consecutive different phases of an underwater breaststroke, extending both arms ahead, arms sweeping down, legs bent then kicking. No water, no bubbles, no other elements.",
+    "src": "swimmer.png",
+    "runtime": "assets/dholavira/swimmer.webp"
+  }
+]

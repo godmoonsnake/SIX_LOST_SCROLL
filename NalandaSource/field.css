@@ -1,0 +1,250 @@
+dialog[data-page="field"] {
+  width: min(1100px, 96vw);
+  max-height: 96vh;
+  padding: 1.15em 1.55em;
+  font-size: clamp(13px, 1.13vw, 17px);
+  background:
+    radial-gradient(ellipse at 100% 0%, #15413e, transparent 52%), #09282e;
+}
+dialog[data-page="field"] header {
+  margin: 0 0 0.65em;
+  padding-bottom: 0.3em;
+}
+.field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65em;
+  margin: 0 0 0.72em;
+}
+.field-head h1 {
+  font-size: clamp(23px, 2.25vw, 35px);
+  margin: 0.12em 0 0;
+}
+.field-head button {
+  margin-left: 0.45em;
+}
+.field-head small,
+.mentor > small {
+  color: var(--sea);
+}
+.legacy-steps {
+  padding: 0.85em 0.2em;
+  border-top: 1px solid var(--line);
+  line-height: 1.95;
+  color: var(--gold);
+  font-size: 0.92em;
+}
+.seal {
+  font-size: 0.78em;
+  margin-top: 0.2em;
+  color: var(--sea);
+}
+.field-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(255px, 1fr);
+  gap: 1.15em;
+  align-items: stretch;
+}
+.field-main,
+.mentor {
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #041c229c;
+  overflow: hidden;
+}
+.mentor {
+  padding: 1.15em 1.23em;
+}
+.mentor h3 {
+  font:
+    600 1.33em Georgia,
+    serif;
+  margin: 0.24em 0 0.22em;
+  color: var(--paper);
+}
+.land {
+  position: relative;
+  background:
+    linear-gradient(#08252c52, #011a229c),
+    var(--art) center / cover;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+.land svg {
+  display: block;
+  width: 100%;
+  max-height: 38vh;
+  margin: auto;
+}
+.land [data-pillar] {
+  transition: filter 0.2s ease;
+}
+.land .ringing {
+  filter: brightness(1.65) drop-shadow(0 0 14px #ffd180);
+}
+.legacy {
+  position: absolute;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #0c262ce8;
+  border: 1px solid #ffc57180;
+  padding: 0.35em 0.9em;
+  border-radius: 20px;
+  color: var(--gold);
+  font-weight: 650;
+  font-size: 0.94em;
+}
+.mission {
+  padding: 0.72em 1.13em 0.85em;
+}
+.mission h2 {
+  font-size: 1.4em;
+}
+.mission p {
+  margin: 0.25em 0 0.7em;
+}
+.mission .feedback {
+  margin: 0.44em 0 0;
+}
+.field-actions,
+.field-modes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45em;
+}
+.field-actions .break {
+  height: 0;
+  flex-basis: 100%;
+}
+.field-actions button,
+.mentor button,
+.field-head button {
+  font-size: 0.93em;
+}
+.field-actions button {
+  min-height: 2.5em;
+}
+.field-modes {
+  margin: 0.67em 0;
+}
+.field-modes button {
+  flex: 1;
+}
+.presets {
+  display: grid;
+  gap: 0.45em;
+  margin: 0.74em 0;
+}
+.presets button {
+  text-align: left;
+  line-height: 1.36;
+}
+.field-choice {
+  margin: 0.8em 0;
+  padding: 0.75em 0;
+  border-top: 1px solid #7ceed24a;
+  border-bottom: 1px solid #7ceed24a;
+}
+.field-choice p {
+  margin: 0.33em 0 0.65em;
+}
+.field-form input {
+  min-width: 6em;
+}
+.field-form input,
+.field-form button {
+  font-size: 0.92em;
+}
+.field-layout + .sub {
+  margin: 0.6em 0 0.25em;
+}
+.field-layout summary {
+  font-weight: 600;
+}
+.flow {
+  animation: stream 1.5s linear infinite;
+}
+.strand {
+  stroke-dasharray: 180;
+  animation: weave 0.58s ease-out both;
+}
+.crossing {
+  animation: walk 3s ease-in-out forwards;
+}
+@keyframes stream {
+  to {
+    stroke-dashoffset: -72;
+  }
+}
+@keyframes weave {
+  from {
+    stroke-dashoffset: 180;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes walk {
+  to {
+    transform: translateX(470px);
+  }
+}
+@media (max-width: 790px) {
+  .field-layout {
+    grid-template-columns: 1fr;
+  }
+  .field-head {
+    flex-wrap: wrap;
+  }
+  .mentor {
+    padding: 0.85em;
+  }
+  .land svg {
+    max-height: 32vh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow,
+  .strand,
+  .crossing,
+  .oar {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+  font-variant-numeric: tabular-nums;
+}
+td,
+th {
+  padding: 0.36em 0.58em;
+  text-align: right;
+  border-bottom: 1px solid var(--line);
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+th,
+tbody tr:last-child {
+  font-weight: 700;
+  color: var(--gold);
+}
+td:last-child {
+  color: var(--sea);
+}
+progress {
+  width: 100%;
+  accent-color: var(--sea);
+}
+dialog[data-page="studyResults"] .metric {
+  padding: 0.28em 0;
+}

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>The Six Lost Scrolls · Judge desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f3e9;color:#132f30;font:16px/1.55 'Segoe UI',sans-serif;--ink:#092f33;--mint:#94e2ca;--gold:#f5c879}
+main,.inside{max-width:1180px;margin:auto;padding:0 5vw}header{background:linear-gradient(115deg,#092c30 48%,#185449);color:#fff4d9;padding:32px 0 48px;position:relative;overflow:hidden}
+.crest{position:absolute;right:4vw;bottom:-63px;width:370px;opacity:.27;pointer-events:none}
+header .inside{position:relative}
+.logo,nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.logo{padding-bottom:26px;border-bottom:1px solid #b9d3bf55}
+.tag,h3{font:700 12px/1.5 'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:.15em}
+.tag{color:var(--gold)}.logo .tag{letter-spacing:.21em}
+h1,h2,p{margin:0}h1,h2{font:normal clamp(32px,4.8vw,59px)/1.12 Georgia,serif;letter-spacing:-.03em}
+h1{margin:32px 0 12px}h2{font-size:clamp(27px,3vw,36px);margin:4px 0 15px}h3{color:#21665b;margin:0 0 8px}
+header p{max-width:680px;font-size:18px;color:#d8e9df}.highlight{color:var(--gold)}
+nav{justify-content:start;gap:8px;padding:18px 0;border-bottom:1px solid #95a69b88}
+button,label.file{font:650 15px/1.35 'Segoe UI',sans-serif;cursor:pointer;border:1px solid transparent;border-radius:7px;color:var(--ink);padding:10px 16px;background:transparent}
+label.file{background:var(--gold);display:inline-flex;align-items:center;gap:10px}
+input[type=file]{width:1px;height:1px;opacity:0;position:absolute}
+button[aria-pressed=true],button:hover{background:var(--ink);color:white}
+button:focus-visible,label.file:focus-within,summary:focus-visible{outline:3px solid #b37616;outline-offset:3px}
+section{padding:30px 0 34px}section+section{border-top:1px solid #95a69b88}p+p{margin-top:.8em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.steps{list-style:none;margin:14px 0;padding:0}.steps li{display:grid;grid-template-columns:98px 1fr;gap:14px;border-top:1px solid #95a69b66;padding:17px 0}
+.steps strong{font-weight:700;color:#1a675f;font-variant-numeric:tabular-nums}
+aside{background:#e1ebdd;padding:22px 25px;border-left:4px solid #378673;margin:18px 0}
+aside h2{font-size:26px}kbd{display:inline-block;background:#fffaf0;border:1px solid #aabbb1;border-bottom-width:2px;border-radius:4px;padding:0 5px;color:#194840;font:600 14px/1.6 Consolas,monospace;white-space:nowrap}
+#message{color:var(--mint);font-size:14px;margin-top:13px}#message.error{color:#ffae9b}
+.muted{color:#415f58;font-size:14px}.statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0}
+.statrow div{border-top:2px solid #338674;padding:11px 0}
+.statrow b{font:normal clamp(25px,2.8vw,36px)/1.35 Georgia,serif;display:block}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{padding:11px 12px;text-align:left;border-bottom:1px solid #aec3b57a;vertical-align:top}
+th{font-weight:650;background:#e4e8dc}tr.total{font-weight:bold;background:#e0eee3}
+.outcome{font-weight:650;color:#95601c}
+.scroll{overflow:auto;margin:18px 0}
+summary{cursor:pointer;font-weight:650;margin-top:12px}
+[hidden]{display:none!important}
+footer{border-top:1px solid #95a69b88;margin-bottom:24px;padding-top:16px}
+@media(max-width:780px){.grid{grid-template-columns:1fr;gap:14px}.statrow{grid-template-columns:1fr 1fr}.steps li{grid-template-columns:76px 1fr}.crest{right:-130px}nav button{padding:8px}section{padding:23px 0}header{padding:24px 0}}
+@media print{.logo label,nav,.crest,#print,footer{display:none}body,header,.tag,header p,#message{background:white;color:#142e2f}header{padding:0}h1{font-size:29px;margin-top:7px}section{padding:12px 0}tr,.statrow,aside{break-inside:avoid}main,.inside{padding:0}table,body{font-size:12px}td,th{padding:6px}}
+#lesson svg{width:100%;max-height:175px;display:block;margin:18px auto}
+#lesson a{color:#16564b;overflow-wrap:anywhere}
+#lesson .line{border-bottom:1px dotted #577068;min-height:2em}
+@media print{body:has(#lesson:not([hidden])) header{display:none}#lesson svg{max-height:127px}#lesson .steps li{padding:9px 0}#lesson .muted{font-size:11px}#lesson a:after{content:" (" attr(href) ")"}}
+</style>
+</head>
+<body>
+<header>
+<svg class="crest" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="#ffdc88">
+<defs><g id="petal"><path d="M0 -26 Q-47 -71 0 -164 Q47 -71 0 -26 M0 -62 L0 -176"/><circle cy="-174" r="5"/></g></defs>
+<circle r="192"/><circle r="184"/><circle r="121"/><circle r="116"/><circle r="24"/><circle r="16"/>
+<use href="#petal"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(150)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(210)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(300)"/><use href="#petal" transform="rotate(330)"/>
+</svg>
+<div class="inside">
+<div class="logo"><span class="tag">Humanity XP &nbsp; / &nbsp; Track 3 &nbsp; / &nbsp; R8</span>
+<label class="file">Open session JSON &nbsp; ↑<input type="file" id="file" accept=".json,application/json"></label></div>
+<h1>The Six Lost Scrolls</h1>
+<p>One player starts a living bridge. Another inherits it. What knowledge has to travel with the roots?</p>
+<div id="message" role="status">Offline guide · Open a game export to inspect that session on this device.</div>
+</div></header>
+<main>
+<nav aria-label="Judge desk">
+<button data-tab="demo" aria-pressed="true">Play the demo</button>
+<button data-tab="evidence" aria-pressed="false">Session evidence</button>
+<button data-tab="technical" aria-pressed="false">How Chotu works</button>
+<button data-tab="lesson" aria-pressed="false">Classroom activity</button>
+<button id="print">Print view</button>
+</nav>
+<div id="demo">
+<section>
+<h3>Three minutes · Two players or solo</h3>
+<h2>Let the judge inherit a decision</h2>
+<p>Extract the full package. Open <b>Launchpad.exe</b> and select <b>Explore AI Experience</b>. The campaign keeps its own save. Press <kbd>F6</kbd> to jump between stops, <kbd>F7</kbd> for the passport or <kbd>F8</kbd> for the local AI inspector.</p>
+<ol class="steps">
+<li><strong>0–40 s</strong><div><b>Hampi · One mistake, two questions</b><br>Press <kbd>R</kbd>. Wait until the four note buttons appear. Play <kbd>1 2 3</kbd>. Compare Standard and Intel AI. Open <b>Ask Chotu</b> and switch between the animal and beat questions. Press <kbd>F8</kbd> inside practice to see the input, selected exercise and worker time. Return to the pillars and try <kbd>1 3 2</kbd>.</div></li>
+<li><strong>40–90 s</strong><div><b>Meghalaya · Give away the keyboard</b><br>Choose Meghalaya, then <b>Pass the bridge</b>. Choose Orchard. Guide span 2 and let time pass. Mark span 1, choose <b>Tend here</b> and pass the bridge. Ask the judge why a connected span still needs attention. Let them compare the two questions and choose the action. They can accept or ignore your advice.</div></li>
+<li><strong>90–110 s</strong><div><b>A new bend · No Chotu</b><br>Choose <b>Try another without help</b>. Let the judge handle a different young strand and an older section. Ask them to explain the difference between game time and the years that communities spend guiding living roots. The report records the attempt, not their explanation.</div></li>
+<li><strong>110–170 s</strong><div><b>Nalanda · Reach the library</b><br>Return to play and select Nalanda. Press <kbd>Enter</kbd> to run. Switch lanes with <kbd>← →</kbd>, jump with <kbd>↑</kbd> and slide with <kbd>↓</kbd>. If time is short, go straight to Report.</div></li>
+<li><strong>170–180 s</strong><div><b>Show what happened</b><br>Select <b>Report → Evidence → Save evidence</b>. Open that JSON above. The dashboard keeps authored benchmarks separate from actual session outcomes.</div></li>
+</ol>
+<aside><h2>If you have only one minute</h2><p>Use <kbd>F6</kbd> and choose “Two keepers” → Orchard. Spend both first-generation turns waiting. Leave a note on the gap. The inheritor now has <b>both</b> a gap and an ageing section. Ask about growth and then care, keeping the board identical. The judge can guide span 2, tend span 1 and let time pass.</p></aside>
+</section>
+</div>
+<div id="evidence" hidden><section><h3>Local session file</h3><h2>Open evidence from a session</h2><p>Use Report → Evidence → Save evidence in the game. Then select <b>Open session JSON</b> at the top of this page. The file is read locally. This page makes no network requests.</p></section></div>
+<div id="technical" hidden>
+<section><h3>Gameplay and Intel integration</h3><h2>From the player’s move to a visible cue</h2>
+<div class="grid"><div><p><b>1. The game observes.</b> Rules check the puzzle. Hampi can identify swapped notes or a different animal. The bridge records gaps, growth and care. Authored rules decide whether a move succeeds.</p><p><b>2. The player asks.</b> A short English question can replace the default observation as the query. With no question, the game can supply mistake context and the last practice that preceded a successful retry.</p></div>
+<div><p><b>3. OpenVINO ranks.</b> A local TinyBERT reranker compares the query with two exercise descriptions for this region. The renderer uses the returned index. The model runs in a separate worker.</p><p><b>4. The board responds.</b> Guidance might trace a missing root path or mark a section needing care. Players can switch cues or choose Standard. A new layout removes both cues.</p></div></div>
+</section>
+<section><h3>On the judging laptop</h3><h2>Verify the actual worker</h2>
+<p>Disconnect before launch if demonstrating offline use. F8 shows the host and the configured worker. Wait for device selection to finish, then run the 20-call check. Eligible Intel accelerators are probed when reported by the runtime. A CPU worker can win. A device name in the hardware list does not prove it ran the model.</p>
+<p>For a second check, choose <b>Compare 60 questions</b>. The move-only rule sees the authored signal. The keyword rule sees the question and uses that signal for ties. The model sees the question and two candidate descriptions. Candidate order is reversed on the second call. These questions and the keyword list were prepared together. Results describe this fixture only.</p>
+<aside><b>Keep claims narrow.</b> Timing covers the reranking call. It does not measure graphics performance or power. A correct recall answer measures that response. A new layout checks the player’s first attempt at a related task. Neither measures lasting learning.</aside>
+</section></div>
+<div id="lesson" hidden><section>
+<h3>The Six Lost Scrolls &nbsp; / &nbsp; Meghalaya &nbsp; · &nbsp; 5 minutes &nbsp; · &nbsp; Pairs &nbsp; · &nbsp; Ages 10+</h3>
+<h2>What will you leave for the next keeper?</h2>
+<p>In Meghalaya, Khasi and Jaintia communities guide living fig roots across water over many years. What would happen if everyone stopped caring for the crossing as soon as they could walk across it?</p>
+<svg viewBox="0 0 720 146" role="img" aria-label="Three spans over a river. Span 1 is mature, span 2 has a gap and span 3 is young.">
+<rect width="720" height="146" rx="15" fill="#d7ebe6"/>
+<path d="M0 0H122Q50 85 144 146H0M720 0H590Q694 69 583 146H720" fill="#33665c"/>
+<path d="M147 36Q215 22 300 36T509 37M206 105Q240 93 330 106T556 100" stroke="#7eafa9" fill="none" stroke-width="4"/>
+<g stroke-linecap="round" fill="none"><path d="M34 60Q136 91 250 68M28 78Q131 56 250 80" stroke="#754924" stroke-width="9"/>
+<path d="M263 74H456" stroke="#825938" stroke-dasharray="5 13" stroke-width="4"/>
+<path d="M470 74Q553 90 690 63" stroke="#4a762c" stroke-width="5"/></g>
+<g text-anchor="middle" fill="#113730" font-family="Segoe UI,sans-serif" font-size="19" font-weight="bold">
+<text x="178" y="128">1 · Mature</text><text x="360" y="128">2 · Gap</text><text x="541" y="128">3 · Young</text></g></svg>
+<p><b>Play on paper</b> or open <b>F6 → Two keepers → Orchard</b> in the tour. Everyone shares one goal. Leave three mature spans with no care marks. These turn rules are imaginary. Real roots take years to grow.</p>
+<p><b>One action per turn.</b> Guide a gap into a young root. Tend one span to erase its care mark. Or let time pass to mature all young roots without a care mark.</p>
+<ol class="steps">
+<li><strong>0–2 min</strong><div><b>First keeper.</b> Take two turns. Update the diagram after each one. At handoff, add a care mark to span 1. Circle one span and write a short message to the next keeper.<div class="line">My message &nbsp; </div></div></li>
+<li><strong>2–4 min</strong><div><b>Next keeper.</b> Read the message and decide whether to follow it. You have up to three turns. Record what you did. Swap roles if there is time.<div class="line">My moves &nbsp; </div></div></li>
+<li><strong>4–5 min</strong><div><b>Discuss.</b> Which choice by the first keeper made your job easier or harder? What would the game miss if one player could build a finished bridge instantly?</div></li>
+</ol>
+<p class="muted"><b>For the facilitator.</b> Listen for both guiding growth and continued care across generations. Try a second crossing with a mature span, a young span and a mature span needing care. Can the pair solve it in two moves without a hint?</p>
+<p class="muted">Read more when online · <a href="https://rc-www.meghalayatourism.in/experiences-4/living-root-bridges/" rel="noopener" target="_blank">Meghalaya Tourism, Living Root Bridges</a></p>
+</section></div>
+<footer class="muted">The Six Lost Scrolls · Local session viewer · No uploads or account required</footer></main>
+<script>
+const $=id=>document.getElementById(id)
+function tab(id){
+ for(const b of document.querySelectorAll('[data-tab]')){
+  $(b.dataset.tab).hidden=b.dataset.tab!==id
+  b.setAttribute('aria-pressed',String(b.dataset.tab===id))
+ }
+}
+for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>tab(b.dataset.tab)
+$('print').onclick=()=>window.print()
+function el(tag,text,cls){
+ const node=document.createElement(tag)
+ if(text!=null)node.textContent=text
+ if(cls)node.className=cls
+ return node
+}
+function table(headers,rows){
+ const outer=el('div',null,'scroll'),t=el('table'),head=el('thead'),body=el('tbody')
+ const h=el('tr')
+ headers.forEach(s=>h.append(el('th',s)));head.append(h)
+ for(const r of rows){const tr=el('tr',null,r[0]==='Total'?'total':'')
+  r.forEach(s=>tr.append(el('td',s)));body.append(tr)}
+ t.append(head,body);outer.append(t);return outer
+}
+function stats(items){
+ const row=el('div',null,'statrow')
+ for(const [name,value] of items){const col=el('div',name,'muted');col.append(el('b',value));row.append(col)}
+ return row
+}
+const ms=n=>Number.isFinite(n)?n.toFixed(2)+' ms':'—'
+const outcome=x=>x===true?'Correct':x===false?'Review':'—'
+const score=o=>Object.keys(o).length?Object.values(o).filter(Boolean).length+' / '+Object.keys(o).length:'—'
+function render(d){
+ if(!['R5','R6','R7','R8'].includes(d.edition)||!Array.isArray(d.regions)||d.regions.length!==6||!Array.isArray(d.recentDecisions))throw Error()
+ const root=document.createDocumentFragment()
+ const part=(tag,title)=>{const section=el('section');section.append(el('h3',tag),el('h2',title));root.append(section);return section}
+ const a=part('Recorded gameplay · '+d.mode,d.host||'Local session')
+ a.append(el('p',[d.runtime,d.runtimeVersion,d.modelRevision].filter(Boolean).join('  ·  '),'muted'))
+ a.append(stats([['Successful rankings',d.successfulGameplayCalls],['Mean rerank time',ms(d.meanRerankMs)],['Unavailable calls',d.failedOrUnavailable],['Manual changes',d.manualSwitches]]))
+ const targets=Object.entries(d.workerTargets).map(([k,v])=>k+' × '+v).join('  /  ')
+ a.append(el('p','Successful worker targets · '+(targets||'No successful calls')+'. '+(d.rendererWebBlock?'Renderer web blocking was configured.':'No renderer web block was reported.')))
+ const b=part('Session outcomes','What the player tried')
+ b.append(stats([['Immediate recall',score(d.firstRecallByRegion)],['Workshops solved',Object.keys(d.completedWorkshops).length+' / 6'],['New layouts · first try',score(d.firstTransferByRegion)],['Retries solved after practice',d.nextAttemptsAfterPractice?d.nextAttemptsSolved+' / '+d.nextAttemptsAfterPractice:'—']]))
+ b.append(table(['Place','First recall','Workshop','New layout'],d.regions.map((n,i)=>[n,outcome(d.firstRecallByRegion[i]),d.completedWorkshops[i]?'Solved':'—',outcome(d.firstTransferByRegion[i])])))
+ b.append(el('p','A dash means no result. The new layout has no coaching. Counts describe this session only.','muted'))
+ if(d.bridge){
+  const x=el('aside');x.append(el('h2','The bridge passed on'),el('p','Destination · '+d.bridge.destination+'  /  Note · '+d.bridge.advice+' on span '+d.bridge.marker+'  /  '+(d.bridge.finished?'Crossing completed':'In progress')))
+  x.append(el('p',d.bridge.moves.map(([k,i],n)=>(n===2?'Handoff → ':'')+k+(k==='wait'?'':' on '+(i+1))).join(' → ')));b.append(x)
+ }
+ if(d.recentDecisions.length){
+  const c=part('Latest decisions','What Chotu selected')
+  c.append(table(['Observation','Output','Source','Model','Round trip'],d.recentDecisions.map(e=>[e.input,e.output,e.source,ms(e.ms),ms(e.trip)])))
+  c.append(el('p','Newest first. Player-typed questions are excluded. Model time is part of the round trip.','muted'))
+ }
+ if(d.quickCheck){
+  const q=d.quickCheck,c=part('Separate diagnostic','Two preset questions')
+  c.append(stats([['Completed',q.count+' / 20'],['Expected cue',q.matched+' / 20'],['Median',ms(q.median)],['95th percentile',ms(q.p95)]]))
+  c.append(el('p','Worker · '+(q.devices||'—')+'. Ten repetitions per preset.'))
+ }
+ if(d.comparison){
+  const r=d.comparison,c=part('Authored cases · diagnostic only','Question matching')
+  c.append(table(['Region','Move only','Keyword rule','Model','Order changes','Incomplete pairs'],r.summaries.map((s,i)=>[d.regions[i]||'Total',s.observed+' / '+s.count,s.keyword+' / '+s.count,s.model+' / '+s.count,s.flips,s.failures])))
+  c.append(el('p','The questions and keyword list were written together. Each question is ranked in both orders. Only the first result counts toward the model total. These authored cases test repeatability.'))
+  const more=el('details');more.append(el('summary','Inspect mismatched or incomplete cases'))
+  more.append(table(['Region','Authored question','Model','Keyword rule'],r.rows.filter(x=>x.label!==x.model||x.keyword!==x.label||x.reversed!==x.model).map(x=>[d.regions[x.region],x.question,x.model==null?'Missing':outcome(x.model===x.label),outcome(x.keyword===x.label)])))
+  c.append(more)
+ }
+ $('evidence').replaceChildren(root);tab('evidence')
+}
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ try{
+  if(f.size>131072)throw Error()
+  render(JSON.parse(await f.text()))
+  $('message').className='';$('message').textContent='Viewing '+f.name+'  ·  Loaded locally from a user-selected file.'
+ }catch{
+  $('message').className='error';$('message').textContent='Could not read this file. Choose an R5, R6, R7 or R8 session JSON. No new data was loaded.'
+ }
+ e.target.value=''
+}
+</script>
+</body></html>

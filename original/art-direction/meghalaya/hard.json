@@ -1,0 +1,52 @@
+[
+  {
+    "name": "ravine",
+    "refs": [
+      "b"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Repaint ONLY the upper panel as one entire 16:9 image as faithfully as possible, matching its composition, colors, light, naturalistic texture, dense leafy canopy, mossy ledges ending at 22% and 80% horizontally and flat walkable surfaces exactly halfway down, misty waterfalls fading to blue, keep the center totally open. Remove Meera, remove glowing path and symbols and hearts and clock. No HUD, no bridge across.",
+    "src": "ravine.png",
+    "runtime": "assets/meghalaya/ravine.webp"
+  },
+  {
+    "name": "summit",
+    "refs": [
+      "a"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Repaint the entire same 16:9 waterfall background, preserving glowing arch shrine at upper right around 75 percent across and 15 percent down, fern-filled rocky slate cliff face, streams and lush foliage. Clean background with NO character, NO glowing holds or gold or blue dots, NO hearts.",
+    "src": "summit.png",
+    "runtime": "assets/meghalaya/summit.webp"
+  },
+  {
+    "name": "tangle",
+    "refs": [
+      "b"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolated asset cutout of ONLY the beautifully handpainted slim brown interwoven living root bridge from the lower panel, stretching horizontally from left to right as one level long organic rope structure with airy openings, whippy slender curving bark, sprigs of small green leaves and some hanging tendrils. Gentle arc with flat walkable top. Very wide panoramic aspect 4:1. No cliffs, no landscape, no character, no UI. Transparent negative space.",
+    "src": "tangle.png",
+    "runtime": "assets/meghalaya/tangle.webp"
+  },
+  {
+    "name": "ascent",
+    "refs": [
+      "a"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolate just the character Meera in EXACT same climbing pose from behind reaching high with right hand, left foot hanging down, right foot bent out, flowing red scarf left, black braid, teal tunic gold trim, dark pants, sandals, mid-climb. Single detailed full body hand-painted 2D game sprite centered, transparent background. No rocks or holds.",
+    "src": "ascent.png",
+    "runtime": "assets/meghalaya/ascent.webp"
+  },
+  {
+    "name": "haven",
+    "refs": [
+      "b"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Repaint ONLY lower panel background, as a single full 16:9 canvas. EXACT composition of that landscape with the giant tree far left, very misty jungle deep gorge filled with waterfalls and distant towers, glowing arched doorway cut into old temple ruin on mossy cliff occupies the far right 16 percent of canvas with landing ledge at halfway height. Delete the entire bridge leaving empty chasm, delete Meera, falling debris, hearts, all UI.",
+    "src": "haven.png",
+    "runtime": "assets/meghalaya/haven.webp"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "name": "rang",
+    "refs": [
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Entire canvas one 16:9 full bleed painting, no panels, no UI. Repaint ONLY the TOP LEFT Kathputli theatre panel as an empty stage, faithfully reproducing its ornate red and gold scalloped curtains, peacock pillars, lamps, backdrop of dark blue Rajasthani skyline and lower stage. Remove all puppets, strings, moon, people, symbols and hearts. Lots of empty space.",
+    "src": "rang.png",
+    "runtime": "assets/abhaneri/rang.webp"
+  },
+  {
+    "name": "baori",
+    "refs": [
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Entire canvas one 16:9 full bleed painting, no panels, no UI. Repaint ONLY TOP RIGHT stepwell panorama with spectacular dizzying geometric sandstone stairways of Chand Baori, turquoise water, carved balconies and bougainvillea in late golden sun. No glowing signs, paths, people or symbols.",
+    "src": "baori.png",
+    "runtime": "assets/abhaneri/baori.webp"
+  },
+  {
+    "name": "midnight",
+    "refs": [
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Entire canvas one 16:9 full bleed painting, no panels, no UI. Repaint ONLY middle-left panel, night at Chand Baori, cool blue sandstone stairs, emerald lotus water, warm niches, bougainvillea. Empty landscape, no people, beams, paths or signs. Wide view.",
+    "src": "midnight.png",
+    "runtime": "assets/abhaneri/midnight.webp"
+  },
+  {
+    "name": "mela",
+    "refs": [
+      "turnaround",
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Entire canvas one 16:9 full bleed painting, no panels, no UI. Story close up. Meera in teal tunic red scarf smiling, reaching to receive two tiny Kathputli puppets from warm elderly Rajasthani puppeteer with curled white moustache and huge orange turban, behind him ornate scarlet puppet theatre at village fair with lanterns and camels at twilight. Same Meera.",
+    "src": "mela.png",
+    "runtime": "assets/abhaneri/mela.webp"
+  },
+  {
+    "name": "shadowwell",
+    "refs": [
+      "turnaround",
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Entire canvas one 16:9 full bleed painting, no panels, no UI. Suspense story closeup. Meera teal tunic crimson scarf crouches behind carved sandstone screen of Chand Baori in blue moonlight, looking at the mysterious WOMAN Lieutenant in dark indigo hood with silver half-mask over eyes and long dark ponytail, holding bright oil lantern on stairs in background. Golden shafts of light.",
+    "src": "shadowwell.png",
+    "runtime": "assets/abhaneri/shadowwell.webp"
+  },
+  {
+    "name": "ceiling",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Entire canvas one 16:9 full bleed painting, no panels, no UI. Cinematic story. Meera red scarf teal tunic with small black myna bird yellow beak, looks up awestruck at bright luminous golden scroll caught among lotus carvings of the low stone ceiling of a hidden chamber above reflective turquoise stepwell water. Symmetrical reflection in water. Golden sparks. Only Meera and bird.",
+    "src": "ceiling.png",
+    "runtime": "assets/abhaneri/ceiling.webp"
+  },
+  {
+    "name": "dolls",
+    "refs": [
+      "ref"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Transparent isolated sprite sheet. ONLY TWO separate full-body Rajasthani Kathputli string dolls from top left panel, moustached red king LEFT centered x=25%, woman in pink and yellow RIGHT centered x=75%, both hands outstretched, equal heights side by side in separated halves, no strings or shadows. No scenery.",
+    "src": "dolls.png",
+    "runtime": "assets/abhaneri/dolls.webp"
+  },
+  {
+    "name": "lieutenant",
+    "refs": [
+      "ref"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Single isolated full-body 2D sprite on transparent. WOMAN antagonist Lieutenant wearing dark indigo Rajasthani fitted traveling clothes with purple sash, silver half mask over eyes, indigo hood and long black ponytail. Facing LEFT side profile poised striding, holding small lit lantern forward. Detailed, clear silhouette.",
+    "src": "lieutenant.png",
+    "runtime": "assets/abhaneri/lieutenant.webp"
+  }
+]

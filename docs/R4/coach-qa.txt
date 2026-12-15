@@ -1,0 +1,162 @@
+
+> six-lost-scrolls-nalanda@1.6.8-r4 test:coach
+> node NalandaSource/coach-test.cjs && node NalandaSource/coach-test.cjs --manual
+
+Worker {
+  device: 'CPU',
+  initialized: true,
+  blocked: true,
+  cpu: 'AMD Ryzen 7 9700X 8-Core Processor'
+}
+First practice THE SIX LOST SCROLLS / FIELD JOURNAL
+Back to play ×
+Hear the difference
+
+Notes out of order · 1 · 2 · 3
+
+Standard
+Intel AI
+OPENVINO · CPU · 2.86 MS
+Trace the rhythm
+
+Watch the pulse, then tap the melody from memory.
+
+1
+·
+·
+1 · Elephant
+2 · Peacock
+3 · Lion
+4 · Bull
+
+Replay cue
+Try the real pillars ›
+Ask Chotu about this same attempt
+F8 · How Chotu chose
+
+Same notes in both modes. Practice never changes your score.
+CHOTU / LIVE INSPECTOR
+Close ×
+On-device coaching
+Standard
+Intel AI
+
+OpenVINO GenAI · TinyBERT reranker
+
+Host
+AMD Ryzen 7 9700X 8-Core Processor
+Local worker
+CPU
+Web requests
+Renderer blocked
+Rank calls completed
+5
+Mean rank time
+2.74 ms
+Test local AI · 20 calls
+LATEST EVENT
+
+Notes out of order · 1 · 2 · 3 · custom question
+
+↳ Match the carving
+Source
+OpenVINO · CPU
+Rerank call
+2.52 ms
+Round trip
+3.60 ms
+Compare this same attempt Replay this round
+
+The game checks the notes. The model ranks two authored choices. Times exclude warmup. F8 closes.
+THE SIX LOST SCROLLS / FIELD JOURNAL
+Back to play ×
+Local AI check
+
+AMD Ryzen 7 9700X 8-Core Processor
+
+Successful calls
+20 / 20
+OpenVINO worker
+CPU
+Median rerank time
+2.20 ms
+95th percentile
+3.26 ms
+Expected exercise selected
+20 / 20
+
+Two preset questions, ten trials each on the same missed melody.
+
+Timing covers only the model call. This checks the two demonstration prompts, not general accuracy. Diagnostic calls are excluded from gameplay totals.
+
+Run again
+Back to play
+THE SIX LOST SCROLLS / FIELD JOURNAL
+Back to play ×
+Your field notes
+SESSION / GUIDED TOUR
+Chotu
+Completed rankings
+6
+Device calls
+CPU × 6
+Mean rank time
+2.79 ms
+Mode switches on a miss
+2
+Practice successes
+2
+Melodies solved
+1
+20-call check · p95
+3.26 ms
+Heritage
+Pages read
+6 / 6
+Correct on first try
+6 / 6
+Hampi
+Correct
+Dholavira
+Correct
+Alappuzha
+Correct
+Meghalaya
+Correct
+Abhaneri
+Correct
+Konark
+Correct
+
+Immediate recall only. Unanswered pages do not count.
+
+Stops visited · Hampi · Meghalaya · Nalanda · Coaching is local. Timing covers model calls only.
+
+Visit passport
+Tour stops
+New tour
+Return to game
+PASS · all tour stops, practice, comparison, history, passport, report, save isolation
+Worker {
+  device: undefined,
+  initialized: true,
+  blocked: true,
+  cpu: 'AMD Ryzen 7 9700X 8-Core Processor'
+}
+First practice THE SIX LOST SCROLLS / FIELD JOURNAL
+Back to play ×
+Hear the difference
+
+Notes out of order · 1 · 2 · 3
+
+Standard
+Intel AI
+WORKER UNAVAILABLE · FIXED HELP
+Listen again, then repeat the entire melody in order.
+Retry local AI
+Try the real pillars ›
+Ask Chotu about this same attempt
+F8 · How Chotu chose
+
+Same notes in both modes. Practice never changes your score.
+Manual fallback playable

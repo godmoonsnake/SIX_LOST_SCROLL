@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hampi • Art & sound review</title><link rel="stylesheet" href="assets/hampi/interface.css">
+<h1>The Six Lost Scrolls <i>· Hampi</i></h1>
+<nav></nav><canvas width="1920" height="1080" aria-label="Animated production art preview"></canvas>
+<div class="row"><button id="pause">Pause motion</button><label for="audio">Sound cues</label><select id="audio"></select><audio controls></audio></div>
+<div id="detail"></div>
+<script>
+const [frames,cues,story,layout,clips]=DATA
+const root='assets/hampi/', $=s=>document.querySelector(s),ctx=$('canvas').getContext('2d')
+ctx.scale(1.5,1.5)
+const images={}
+const load=async file=>{let img=new Image();img.src=root+file;await img.decode();images[file.split('.')[0]]=img}
+const titles=['Pillars','Bazaar','Escape','Chariot','Exit','Journal','Opening','Arrival','Victory','Motion','Interface']
+let active=0,clock=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches
+function select(i){
+ active=i;clock=0
+ document.querySelectorAll('nav button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i))
+ $('#detail').textContent=i===9?'Key poses and cycles • 12 fps run, 6 fps idle':i===5?story.card.fact:''
+ if(i===10)$('#detail').innerHTML=Object.entries(story.menus).map(([k,v])=>'<h2>'+k+'</h2><div class="row">'+v.map(t=>'<span class="prompt">'+t+'</span>').join('')+'</div>').join('')+'<div class="row">'+story.pins.map(n=>'<span class="region">'+n+'</span>').join('')+'</div><p class="hint">Chotu • '+story.hints.order[0][0]+'</p><div class="card">'+story.card.fact+' '+story.card.action+'</div><p>'+story.credits.join(' · ')+'</p>'
+}
+titles.forEach((t,i)=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>select(i);$('nav').append(b)})
+function setAudio(){let c=cues[$('#audio').value];$('audio').src=root+'audio/'+c.file;$('audio').loop=c.loop}
+for(const [k,c] of Object.entries(cues))$('#audio').add(new Option(c.caption.slice(0,42),k))
+$('#audio').onchange=setAudio;setAudio()
+function toggle(){paused=!paused;$('#pause').textContent=paused?'Resume motion':'Pause motion'}
+$('#pause').onclick=toggle
+if(paused)$('#pause').textContent='Resume motion'
+function sprite(id,x,y,h,w,angle=0){
+ const {file,frame:f}=frames[id];w=w||h*f.w/f.h
+ ctx.save();ctx.translate(x,y-h/2);ctx.rotate(angle)
+ ctx.drawImage(images[file],f.x,f.y,f.w,f.h,-w/2,-h/2,w,h);ctx.restore()
+}
+function bg(name){ctx.drawImage(images[name],0,0,1280,720)}
+function label(s,x,y,size=30,color='#fff1c6'){
+ ctx.fillStyle=color;ctx.font=size+'px Georgia';ctx.textAlign='center';ctx.fillText(s,x,y)
+}
+function draw(t){
+ ctx.fillStyle='#112e30';ctx.fillRect(0,0,1280,720)
+ const idle='idle'+(1+Math.floor(t*6)%6),run='run'+(1+Math.floor(t*12)%8)
+ const bird=Math.floor(t*8)%2?'up':'down'
+ if(active===0){
+ bg('hall');sprite('door',640,418,380,280)
+ sprite(idle,210,608,214);sprite(bird,244,365+Math.sin(t*4)*9,63)
+ layout.hall.pillars.forEach((x,i)=>{
+ ctx.save()
+ if(i===story.sequence[Math.floor(t/.65)%5]-1){ctx.shadowBlur=35;ctx.shadowColor='#ffb700';ctx.drawImage(images.glow,x-155,265,310,310)}
+ sprite(['amber','violet','sapphire','emerald'][i],x,608,294)
+ ctx.restore()
+ })
+ }else if(active===1){
+ bg('bazaar');sprite(idle,382,544,112);sprite('guideShow',845,544,118);sprite('perch',461,544,24)
+ sprite('floor',573,578,140,176);sprite('bush',110,720,151)
+ }else if(active===2){
+ bg('vista');ctx.drawImage(images.arches,-20,-46,1320,640)
+ for(let i=0;i<8;i++)sprite(i===2?'right':i===3?'left':'floor',96+192*i+(i>=3?128:0),745,180,203)
+ sprite('boulder',174,576,272,272,t*2);sprite(run,483,576,110);sprite('beam',1020,516,62,200)
+ ctx.drawImage(images.landing,715,541,58,58)
+ }else if(active===3){
+ bg('chariot');sprite(idle,231,592,112)
+ layout.chariot.wheels.forEach(([x,y],i)=>{sprite(i?'wheelB':'wheelA',x,y+84,168,168,t*(i?-.25:.25));sprite('hub',x,y+20,40,40)})
+ sprite('scroll',640,366+Math.sin(t*2)*6,80)
+ for(let i=0;i<5;i++)ctx.drawImage(images.star,375+i*130,31+35*(i%2),24,24)
+ }else if(active===4){
+ bg('passage');sprite('echo',775,576,112)
+ sprite('cracked',1051,562,290,146);ctx.drawImage(images.glow,834,442,155,155)
+ }else if(active===5){
+ bg('journal');const ink='#412711'
+ label(story.chapter,350,153,40,ink);label(story.location,350,197,26,ink)
+ ctx.drawImage(images.chariot,102,222,495,276)
+ sprite('wheelA',297,434,65,65);sprite('wheelB',401,434,65,65)
+ for(let i=0;i<6;i++)ctx.drawImage(i?images.shelf:images.icon,116+i*80,536,65,65)
+ label(story.reward,925,158,42,ink)
+ ;['amber','violet','sapphire','emerald'].forEach((n,i)=>sprite(n,758+i*111,395,164))
+ label('The stones sing, child, but only',906,465,29,ink);label('for those who listen.',906,502,29,ink);label('Venkanna',919,571,26,ink);sprite('perch',1110,608,95)
+ }else if(active<9){
+ const panel=story.panels[active===6?Math.floor(t/5)%2:active-5]
+ ctx.drawImage(images.story,...panel.crop,0,0,1280,720)
+ ctx.fillStyle='#061318df';ctx.fillRect(0,615,1280,105);label(panel.speaker,640,650,24,'#ffce81');label(panel.line,640,688,26)
+ }else if(active===9){
+ Object.entries(clips.clips).forEach(([k,c],i)=>{
+ const n=c.frames[Math.floor(t*c.fps)%c.frames.length],x=107+i%6*213,y=178+Math.floor(i/6)*235
+ const h=['slide','roll','land','takeoff'].includes(n)?80:n==='jump'?98:143
+ sprite(n,x,y,h);label(k,x,y+37,21)
+ })
+ }else{
+ bg('bazaar');ctx.fillStyle='#041b1bcc';ctx.fillRect(0,0,1280,720)
+ ctx.drawImage(images.icon,539,68,202,202);label(story.title,640,365,78)
+ story.menus.title.forEach((s,i)=>label(s,640,462+54*i,32))
+ }
+ if(active<5)for(let i=0;i<3;i++)ctx.drawImage(images.heart,32+i*45,30,41,41)
+}
+let last=0
+function render(now){if(now-last>40){if(!paused)clock+=Math.min(.1,(now-last)/1000);last=now;draw(clock)}requestAnimationFrame(render)}
+const files=['hall','bazaar','chariot','passage','vista','arches','journal','story'].map(n=>n+'.webp').concat([...new Set(Object.values(frames).map(f=>f.file+'.png'))],['star.svg','heart.svg','landing.svg','glow.svg','shelf.svg','icon.png'])
+select(0)
+Promise.all(files.map(load)).then(()=>{render(100);document.body.dataset.ready='yes'})
+</script></html>

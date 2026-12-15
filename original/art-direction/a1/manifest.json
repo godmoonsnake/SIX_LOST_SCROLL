@@ -1,0 +1,83 @@
+{
+  "project": "The Six Lost Scrolls",
+  "batch": "A1 visual development",
+  "status": "Owner review pending",
+  "productionUse": false,
+  "rightsAndCulturalReview": "Pending",
+  "tool": "OpenAI built-in image generation",
+  "notes": "Pillar close-up uses a tighter camera than traversal. Rebuild journal type, progress indicators, characters, pillars and VFX separately in production.",
+  "assets": [
+    {
+      "id": "a1.turnaround",
+      "revision": 1,
+      "path": "turnaround.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "033FD666C4E805BC8A39B52EDB3416540A50EFFF45A77BACF830054985DDDB85",
+      "source": "exec-70be0a2b-f6f8-4766-b207-3bd9b254e34e.png",
+      "refs": [
+        "exec-0f760215-f3f3-45e2-b37f-c33c2c98cd8c.png"
+      ],
+      "initialPrompt": "Use case: stylized-concept. Create a pristine 3:2 landscape 2D game character turnaround and color key for Meera Rao from the reference game sheets. Image 1's top left young heroine and Image 2's musical pillars heroine are the same girl, use their proportions, face and saturated hand-painted Indian storybook animation look. Extract her identity, no other characters or scenes. Warm ivory lightly textured drawing paper. Exactly three equally tall, fully visible full body figures, on a common ground line, generous margin all sides. Left facing camera front, center strict side profile facing right, right straight back. Calm ready stance with arms slightly out and relaxed, fingers clear. Same athletic Indian girl age 17 with medium brown skin, expressive dark brown eyes, small gold stud earrings, side swept black hair pulled high into a single long thick black braid with red end tie instead of loose ponytail. Bright vermilion scarf around neck with one long tail drifting to image left behind shoulder, deep peacock teal short sleeve knee-length flared explorer kurta with simple cream and antique gold narrow geometric hem, slim brown leather belt, dark charcoal loose tapered trousers, brown leather short hiking boots. Small practical tan leather flap satchel at her RIGHT hip on a single narrow crossbody strap from LEFT shoulder. No weapons. Thin confident warm ink contours, painted fabric shading and highlights, crisp clean silhouettes with expressive human proportions about 6.5 heads tall. Bottom separate strip of seven neat flat painted swatches sampled from her costume and skin. No text, no labels, no lettering, no frames, no gradients behind characters, no scenery or UI.",
+      "prompt": "Precise correction to the reference character sheet. Keep exactly the same paper, three views, swatches, layout, costumes, face, scarf, proportions and style. Correct ONLY the brown satchel strap on the back view at right. The strap should run as a single straight diagonal from the viewer's LEFT shoulder to the bag on the viewer's RIGHT hip, passing BEHIND the braid. Eliminate the extra strap that crosses in the opposite direction. There must be no X shape. Keep the belt and all else unchanged."
+    },
+    {
+      "id": "a1.motion",
+      "revision": 1,
+      "path": "motion.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9E189D0134F1C263EFDCB4AC426EAA00218CFDC3D37BC787BD12A0A548259D51",
+      "source": "exec-fc69193e-7dc0-4a6d-a2b0-0276a2643825.png",
+      "refs": [
+        "exec-0f760215-f3f3-45e2-b37f-c33c2c98cd8c.png"
+      ],
+      "initialPrompt": null,
+      "prompt": "Landscape 3:2 visual development sheet of the exact same teenage heroine Meera in image 1, same face, braid, gold studs, scarf and clothing. Warm light ivory textured drawing paper. Upper 60% of page: six equally sized detailed head and shoulder painted animation portraits in two rows of three, separate and clear, faces easy to compare. Acting poses in reading order: excited curious eyebrows lifted, listening keenly with head tilted, scared trying to joke with an awkward crooked grin, determined brows down looking right, worried about her grandfather with lowered eyes, laughing with relief. Lower 40%: exactly FOUR evenly spaced full body solid dark ink action silhouettes from head to boot at matching scale in a single row, each facing right, read clearly with distinct negative space, visible trailing braid and long loose scarf. Show sprint with high knee, long airborne running jump across gap, low feet-first slide under beam, vertical hanging pose reaching up with both hands to grab a ledge. No environment, no props apart from her usual outfit, no text or numbers, no border, nothing cropped."
+    },
+    {
+      "id": "a1.lineup",
+      "revision": 1,
+      "path": "lineup.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "CAF5B11893BB67D05E23C1BBFE2896761A7DB9D802C6BDF7C20181C9EC6EFDCE",
+      "source": "exec-d4e4f0db-ad56-436c-8011-2113ff933a3f.png",
+      "refs": [
+        "exec-0f760215-f3f3-45e2-b37f-c33c2c98cd8c.png"
+      ],
+      "initialPrompt": null,
+      "prompt": "Create a landscape 3:2 animation production cast lineup for The Six Lost Scrolls. Match the exact character design and warm textured hand-painted rendering from reference 1. Plain light parchment background with a single horizontal floor line. Absolutely no text, numbers, guides or frames. Left half: the same teenage girl Meera shown full body three-quarter view facing right, same proportions, dark braid, red scarf, gold edged teal kurta, cross-body satchel at her right hip, boots. One small common myna bird Chotu perched on her extended gloved-free hand, bird from tail to beak is one sixth of Meera's standing height, chocolate brown body, glossy black hood, distinctive golden yellow orbital patch, feet and yellow beak, a white wing flash. Right half on exact same baseline, slightly taller Thatha Venkanna, a warm gentle elderly South Indian local heritage guide with deep brown skin, kind smiling eyes, gray moustache, short swept back silver hair, reading glasses on a cord, dressed simply in clean cream short sleeved cotton shirt with breast pocket and pen, handwoven white dhoti narrow gold border, terracotta cotton checked towel draped over shoulder and brown sandals. Friendly relaxed open palm gesture, facing her. Both fully visible head to toe with airy separation, same light and scale, feet aligned. No other poses or characters."
+    },
+    {
+      "id": "a1.hampi",
+      "revision": 1,
+      "path": "hampi.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0F06AEB5935B50F43EE1340C5039072CDD6B2492B6E86B4A9DD192452CF09C3C",
+      "source": "exec-84b928ba-248b-4ffe-afec-eb99195a5bd4.png",
+      "refs": [
+        "exec-0f760215-f3f3-45e2-b37f-c33c2c98cd8c.png",
+        "exec-4522e5d2-e607-4d23-8c5b-dff2026561c0.png"
+      ],
+      "initialPrompt": null,
+      "prompt": "Wide 16:9 landscape single gameplay art keyframe for a polished painted 2D Indian adventure. Recreate the composition of ONLY the TOP LEFT musical pillars scene in reference 2 as a single full-bleed widescreen scene, never a grid. Use reference 1 for the identity of Meera. Match the reference 2 luminous painterly environmental detail, crisp silhouettes, turquoise reflected light in deep green-blue shadows and honey-orange slanting dawn rays. Straight on side-scroller camera. A level flat side-view stone walkway across entire frame at 84% height. In a fictional rehearsal hall inspired by Hampi, Karnataka, left and right massive weathered carved stone elephant columns frame a mysterious high closed bronze double door with circular lotus lock and moss, hanging vines, tiny motes. At x=17%, small teenage Meera in strict side profile facing right, height about ONE SIXTH of the frame, boots planted on the walkway, red scarf, braid, teal tunic, leather satchel. A little brown common myna with black head and yellow beak flutters above her. Exactly FOUR separate waist-to-head-height freestanding short stone practice pillars with breathing room, all aligned on walkway at x=34%, 50%, 66%, 82%. Each has a large unique raised animal in gold relief on its front face clearly visible. Left to right elephant with amber jewel above it, peacock with violet jewel, lion with sapphire jewel, bull with emerald jewel. First pillar is ringing, golden motes drifting from its bright edges. Keep all pillars and character well separated. No other people, no musical symbols, no lettering, no numbers, no hearts, no UI, no title, no margins. Spectacular rich painted miniature detail at the edges, clear game readability at center."
+    },
+    {
+      "id": "a1.journal",
+      "revision": 1,
+      "path": "journal.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "38D4446F6575280710F50698C8757A2EE8B91F1A9BE6DEFCF7E36D967A848F78",
+      "source": "exec-cba965fa-2dec-414b-ad48-2e070ee2fca5.png",
+      "refs": [
+        "exec-0f760215-f3f3-45e2-b37f-c33c2c98cd8c.png",
+        "exec-4522e5d2-e607-4d23-8c5b-dff2026561c0.png"
+      ],
+      "initialPrompt": null,
+      "prompt": "Create a single wide 16:9 landscape full-screen in-game journal spread concept. Perfectly straight-on orthographic top down: open well-loved brown leather field notebook with warm handmade cream paper, centered vertical gutter, nearly fills frame on richly textured dark teal Indian block printed cloth. Subtle oxblood ribbon bookmark. Exquisite illustrated adventure game UI, readable, carefully gridded margins, minimal clutter. Inspired by the color and painted textures of the reference sheets. No depicted human characters. Left page is a travel page for first chapter, heading exactly \"The Singing Stones\" in dark teal ink and subheading exactly \"Hampi • Karnataka\". Below, a delicate detailed ink and watercolor landscape of the Hampi stone chariot from middle left of reference 2 in orange boulders at sunrise with palms, a thin hand drawn golden route line connecting a little circular train icon to the chariot. Along the bottom of left page one horizontal shelf with exactly six circular slots, one lit gold with rolled scroll, five empty. Right page is a personal Keeper note page. Heading exactly \"Scroll of Sound\". Below, four small beautiful separate ink studies in a neat row of the carved stone replica pillars from upper left of reference 2 with yellow, purple, blue, green jewels respectively. Underneath write ONLY the sentence \"The stones sing, child, but only for those who listen.\" in readable dark handwritten ink, followed by \"Venkanna\". Small hand painted study of a common myna bird with a black hood, brown feathers and yellow beak perched at lower right corner. One fine line art lotus border band with red and teal detailing per page. Leave natural blank paper space around each element. No other text, no gibberish, no watermark, no outside props. This is the unlocked Hampi detail page."
+    }
+  ]
+}

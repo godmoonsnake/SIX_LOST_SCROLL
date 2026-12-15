@@ -1,0 +1,18 @@
+[
+  {
+    "name": "scout",
+    "refs": [
+      "lineup"
+    ],
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Create just one isolated full-body side view game sprite on transparent background. A slim adult male masked scout, member of the Collector's team, in midnight indigo expedition clothes, face covered by dark cloth below sharp eyes, burgundy scarf and bronze belt, dark trousers and leather boots. Holding a small luminous brass lantern out in front at waist level. Unarmed. Facing LEFT in strict side profile, cautious mid stride walking stance. Match illustrative style of the cast. Tall portrait, entire silhouette fully visible, tight crop with padding, no floor or shadow, no other characters.",
+    "tool": "OpenAI built-in image generation"
+  },
+  {
+    "name": "sentinel",
+    "refs": [
+      "hampi"
+    ],
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. A SINGLE isolated huge front-facing magical living rock guardian boss for the practice temple. A monumental sentient carved golden sandstone lion head with glaring luminous turquoise eyes, massive grinning jaw and squared fangs, carved curling mane and a glowing diamond forehead jewel, a few thin cracks of turquoise light. Nonhuman feline face ONLY like an ornate keystone, no body, no objects behind, no neck. Similar to a magnificent traditional Indian carved yali. Fierce, beautiful and friendly enough for kids. Centered perfectly symmetric, fully visible with slight padding all sides, tightly framed square transparent PNG. Match the gold carved stone of the musical pillars.",
+    "tool": "OpenAI built-in image generation"
+  }
+]

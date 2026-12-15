@@ -1,0 +1,129 @@
+
+> six-lost-scrolls-nalanda@1.6.8-r6 test:campaign
+> node QA/campaign/play.cjs
+
+Playing journey
+title
+lane
+arrival
+bazaar
+lesson
+patrol
+pillars
+escape
+escape
+warden
+wheels
+victory
+echo
+lane
+lane
+PASS journey
+Playing desert
+part 0
+part 1
+part 2
+part 3
+part 3
+part 4
+part 5
+part 6
+part 7
+part 8
+part 9
+part 10
+part 12
+ledge 1
+ledge 2
+ledge 3
+ledge 4
+ledge 5
+ledge 6
+ledge 7
+ledge 8
+ledge 9
+ledge 10
+ledge 11
+ledge 12
+ledge 13
+lane
+lane
+PASS desert
+Playing kerala
+part 0
+part 1
+part 2
+part 3
+part 4
+part 5
+part 5
+phase 6
+phase 7
+part 8
+part 9
+lane
+lane
+PASS kerala
+Playing meghalaya
+part 0
+part 1
+part 2
+part 3
+part 4
+part 5
+part 6
+part 7
+part 8
+lane
+lane
+PASS meghalaya
+Playing abhaneri
+part 0
+part 1
+part 2
+part 3
+part 5
+part 6
+part 8
+terrace 0 0
+terrace 0 1
+terrace 0 2
+part 9
+terrace 1 0
+terrace 1 1
+terrace 1 2
+part 11
+part 13
+lane
+lane
+PASS abhaneri
+Playing konark
+part 0
+part 1
+part 2
+part 3
+part 5
+part 6
+part 7
+part 9
+part 10
+part 11
+part 12
+part 14
+phase 1 won 60 5
+phase 2 won 68 26
+phase 3 won 24 63
+The Last Library
+
+The doors close behind Meera. The keepers stop the Collector outside. Dadu is waiting.
+
+S · Perfect archive　·　Best pages 12 / 12
+Keeper of Dawn outfit equipped • Starweave scarf earned
+12 / 12 pages · 0 stumbles
+Flawless run ✦ Eclipse outfit · Golden Chotu · Dadu’s diary
+
+Reunite with DaduDadu’s diaryRun again
+part 16
+part 18
+lane
+PASS konark

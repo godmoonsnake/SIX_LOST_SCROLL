@@ -1,0 +1,36 @@
+[
+  {
+    "name": "prizetheft",
+    "refs": [
+      "strength",
+      "opponents"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Widescreen 16:9 single full bleed cinematic story frame. Keep faces and story objects above lower quarter. The moment of theft at the Kerala snakeboat race prize ceremony. Medium close shot. The bearded captain (bottom row of character sheet, burgundy open sleeveless vest, red headband and cream dhoti) at right has just grabbed a conspicuous small bright royal BLUE rectangular metal cash box with brass latch and gold lotus painted on front. Lid slightly ajar shows bundles of green banknotes. He sprints right while looking back with a guilty sneer. Meera at left on jetty in teal tunic, red scarf and long braid reaches toward him in shock. Stunned rowing team behind. Sunset backwaters, palms. No scroll.",
+    "src": "prizetheft.png",
+    "runtime": "assets/kerala/prizetheft.webp"
+  },
+  {
+    "name": "prizechase",
+    "refs": [
+      "strength",
+      "opponents",
+      "deck"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Widescreen 16:9 single full bleed cinematic story frame. Keep faces and story objects above lower quarter. Dynamic wide action shot of a foot chase across the moored Kerala snakeboats at orange sunset. The captain (bearded man with red headband, burgundy sleeveless open vest, cream dhoti from lower row of sheet) far right fleeing to the right holding a small royal BLUE metal cash box with gold lotus on front. Meera in teal tunic, brown boots, long braid and fluttering red scarf center left in a spectacular running leap to the right between two wooden boats, chasing him. Splashing water, dramatic low angle, temple festival crowd and coconut palms in distance, no scroll.",
+    "src": "prizechase.png",
+    "runtime": "assets/kerala/prizechase.webp"
+  },
+  {
+    "name": "prizereturn",
+    "refs": [
+      "strength",
+      "opponents"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Widescreen 16:9 single full bleed cinematic story frame. Keep faces and story objects above lower quarter. Warm emotional resolution on the wooden race jetty in Kerala, festival crowds cheering, sun just setting. Meera in teal tunic and red scarf, long braid on left returns a bright blue metal prize money box with brass latch and gold lotus emblem on its front to a grateful crew of young adult South Indian boatmen wearing white headbands at right. The blue box between their hands is OPEN with neatly tied stacks of green banknotes visible inside. Behind, the bearded captain (red headband, maroon vest and cream dhoti, from bottom row of sheet) standing with head bowed in remorse. No scroll.",
+    "src": "prizereturn.png",
+    "runtime": "assets/kerala/prizereturn.webp"
+  }
+]

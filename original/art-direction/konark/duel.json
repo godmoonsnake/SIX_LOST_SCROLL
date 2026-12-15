@@ -1,0 +1,82 @@
+[
+  {
+    "name": "vault",
+    "refs": [
+      "library"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Environment ONLY for real-time side-view boss arena. 16:9 wide symmetrical underground Nalanda library exactly as shown, richly carved sandstone pillars at edges, endless niches of palm leaf manuscripts, warm amber shafts from ceiling, deep indigo dark central recess, towering circular carved solar relief with six gemstones at center. Lower 24 percent smooth horizontal stone floor, horizontal front edge at y=77%, clear flat walking space. Empty, no people or interfaces.",
+    "src": "vault.png",
+    "runtime": "assets/konark/vault.webp"
+  },
+  {
+    "name": "collectorguard",
+    "refs": [
+      "library"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolated transparent full body sprite. ONLY the exact Collector from right side of reference. Silver slicked back hair, silver beard, same face, black fitted bandhgala jacket gold buttons dark trousers formal boots gold edged crimson lined black cape flying to right. Athletic mature Indian man. Facing LEFT profile, feet fully visible. No props, no scenery or effects. Single full length action pose, standing proud facing left, confident guard stance hands poised",
+    "src": "collectorguard.png",
+    "runtime": "assets/konark/collectorguard.webp"
+  },
+  {
+    "name": "collectorrush",
+    "refs": [
+      "library"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolated transparent full body sprite. ONLY the exact Collector from right side of reference. Silver slicked back hair, silver beard, same face, black fitted bandhgala jacket gold buttons dark trousers formal boots gold edged crimson lined black cape flying to right. Athletic mature Indian man. Facing LEFT profile, feet fully visible. No props, no scenery or effects. Single full length action pose, lunging left, long running stride, palm thrust forward, cape streaming out",
+    "src": "collectorrush.png",
+    "runtime": "assets/konark/collectorrush.webp"
+  },
+  {
+    "name": "collectorcast",
+    "refs": [
+      "library"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolated transparent full body sprite. ONLY the exact Collector from right side of reference. Silver slicked back hair, silver beard, same face, black fitted bandhgala jacket gold buttons dark trousers formal boots gold edged crimson lined black cape flying to right. Athletic mature Indian man. Facing LEFT profile, feet fully visible. No props, no scenery or effects. Single full length action pose, one hand lifted overhead and other extended left, fingers spread, commanding light",
+    "src": "collectorcast.png",
+    "runtime": "assets/konark/collectorcast.webp"
+  },
+  {
+    "name": "collectorrecoil",
+    "refs": [
+      "library"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolated transparent full body sprite. ONLY the exact Collector from right side of reference. Silver slicked back hair, silver beard, same face, black fitted bandhgala jacket gold buttons dark trousers formal boots gold edged crimson lined black cape flying to right. Athletic mature Indian man. Facing LEFT profile, feet fully visible. No props, no scenery or effects. Single full length action pose, staggering violently backward towards right, head tilted back, arms flung wide",
+    "src": "collectorrecoil.png",
+    "runtime": "assets/konark/collectorrecoil.webp"
+  },
+  {
+    "name": "collectorkneel",
+    "refs": [
+      "library"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolated transparent full body sprite. ONLY the exact Collector from right side of reference. Silver slicked back hair, silver beard, same face, black fitted bandhgala jacket gold buttons dark trousers formal boots gold edged crimson lined black cape flying to right. Athletic mature Indian man. Facing LEFT profile, feet fully visible. No props, no scenery or effects. Single full length action pose, defeated on one knee bowing his head, exhausted, holding one hand on ground",
+    "src": "collectorkneel.png",
+    "runtime": "assets/konark/collectorkneel.webp"
+  },
+  {
+    "name": "laststand",
+    "refs": [
+      "library"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. New wide 16:9 cinematic showdown in same library. The same silver haired Collector in black high collar coat now has a gold medallion crackling with violet energy at his chest. Cloak blowing. He raises a hand, emitting violet magic. Meera at left teal tunic red scarf raises her hands as six radiant golden scrolls circle her. Eye contact, action close up, no other people.",
+    "src": "laststand.png",
+    "runtime": "assets/konark/laststand.webp"
+  },
+  {
+    "name": "lastknot",
+    "refs": [
+      "library"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 cinematic ending in same library. The Collector silver beard black clothing on right falls to his knees exhausted, glowing golden magical puppet strings wrapping his arms. Meera teal and red in foreground left controlling the strings, a small black myna bird yellow beak flying above with keys, villagers with lights cheering behind, triumphant.",
+    "src": "lastknot.png",
+    "runtime": "assets/konark/lastknot.webp"
+  }
+]

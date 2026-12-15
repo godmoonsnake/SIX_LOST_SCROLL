@@ -1,0 +1,182 @@
+
+> six-lost-scrolls-nalanda@1.6.8-r4 test
+> node NalandaSource/fps-test.cjs && node NalandaSource/run-test.cjs && node NalandaSource/package-test.cjs && node NalandaSource/wardrobe-test.cjs
+
+[
+  [
+    30,
+    {
+      x: 7.699009003746404e-87,
+      lift: 0,
+      slidePose: 0,
+      keys: 6,
+      leaps: 6,
+      slides: 4,
+      misses: 0,
+      pages: 12
+    },
+    true
+  ],
+  [
+    60,
+    {
+      x: 7.699009003746404e-87,
+      lift: 0,
+      slidePose: 0,
+      keys: 6,
+      leaps: 6,
+      slides: 4,
+      misses: 0,
+      pages: 12
+    },
+    true
+  ],
+  [
+    120,
+    {
+      x: 1.6648233222599943e-86,
+      lift: 0,
+      slidePose: 0,
+      keys: 6,
+      leaps: 6,
+      slides: 4,
+      misses: 0,
+      pages: 12
+    },
+    true
+  ]
+]
+One last step
+
+Cross the threshold to open the library.
+
+↑ Jump
+The Last Library
+
+All three seals are open. Dadu is waiting inside.
+
+Keeper of Dawn outfit equipped • Starweave scarf earned
+4 / 12 pages · 11 stumbles
+
+Reunite with DaduRun again
+[
+  'The Last Library\n' +
+    '\n' +
+    'All three seals are open. Dadu is waiting inside.\n' +
+    '\n' +
+    'Keeper of Dawn outfit equipped • Starweave scarf earned\n' +
+    '12 / 12 pages · 0 stumbles\n' +
+    'Flawless run ✦ Eclipse outfit · Golden Chotu · Dadu’s diary\n' +
+    '\n' +
+    'Reunite with DaduDadu’s diaryRun again',
+  {
+    seals: 6,
+    books: [
+      0,  3, 7, 11, 1,
+      2,  4, 5,  6, 8,
+      9, 10
+    ],
+    doors: [ 3, 5, 0, 1, 2, 4 ],
+    won: true,
+    perfect: true,
+    bestPages: 12,
+    libraryReady: true
+  }
+]
+New game
+Journal
+Settings
+Demo
+Credits
+Primer · Read anytime in the journal
+Collector duelCaptain duel
+[
+  'Sound off\n' +
+    'Pause Ⅱ\n' +
+    'GURUKKAL AMMA\n' +
+    '\n' +
+    'You said it belongs to everyone. So, everyone came.\n' +
+    '\n' +
+    'Continue [E]\n' +
+    'Skip scene',
+  { equipped: 'gujarat-lane', gifts: [ 'gujarat', 'gujarat-lane' ] }
+]
+The Six Lost Scrolls NALANDA　 /　 THE LAST LIBRARY
+Moonlit Causeway
+0 / 12 pages Pause Ⅱ
+Collect the keys
+← →　Change lane　　 ↑ / Space　Jump　　 ↓　Slide
+[
+  'Sound off\n' +
+    'Pause Ⅱ\n' +
+    'DADU\n' +
+    '\n' +
+    'You found the scrolls. But look behind you, Meera. You found the people who keep them alive.\n' +
+    '\n' +
+    'Continue [E]\n' +
+    'Skip scene\n' +
+    '☀\n' +
+    'Sky Library · St',
+  {
+    equipped: 'keeper',
+    gifts: [
+      'gujarat',        'gujarat-lane',
+      'karnataka',      'kerala',
+      'meghalaya',      'rajasthan',
+      'odisha',         'nalanda',
+      'karnataka-lane', 'kerala-lane',
+      'meghalaya-lane', 'rajasthan-lane',
+      'odisha-lane',    'celestial',
+      'keeper'
+    ]
+  }
+]
+New game
+Journal
+Settings
+Demo
+Credits
+Primer · Read anytime in the journal
+Collector duelCaptain duel
+0 lane []
+1 lane [ 'karnataka', 'karnataka-lane' ]
+2 lane [ 'karnataka', 'gujarat', 'karnataka-lane', 'gujarat-lane' ]
+3 lane [
+  'karnataka',
+  'gujarat',
+  'kerala',
+  'karnataka-lane',
+  'gujarat-lane',
+  'kerala-lane'
+]
+4 lane [
+  'karnataka',
+  'gujarat',
+  'kerala',
+  'meghalaya',
+  'karnataka-lane',
+  'gujarat-lane',
+  'kerala-lane',
+  'meghalaya-lane'
+]
+5 lane [
+  'karnataka',
+  'gujarat',
+  'kerala',
+  'meghalaya',
+  'rajasthan',
+  'karnataka-lane',
+  'gujarat-lane',
+  'kerala-lane',
+  'meghalaya-lane',
+  'rajasthan-lane'
+]
+6 lane [
+  'karnataka',      'gujarat',
+  'kerala',         'meghalaya',
+  'rajasthan',      'odisha',
+  'nalanda',        'karnataka-lane',
+  'gujarat-lane',   'kerala-lane',
+  'meghalaya-lane', 'rajasthan-lane',
+  'odisha-lane'
+]

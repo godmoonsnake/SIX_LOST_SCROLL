@@ -1,0 +1,989 @@
+{
+  "edition": "R6",
+  "mode": "tour",
+  "runtime": "OpenVINO GenAI",
+  "host": "AMD Ryzen 7 9700X 8-Core Processor",
+  "runtimeVersion": "2026.5.1",
+  "modelRevision": "tinybert-81d1926f-2x64-ov2026.5.1-v1",
+  "eligible": [
+    "CPU"
+  ],
+  "reportedDevices": [
+    {
+      "id": "CPU",
+      "name": "AMD Ryzen 7 9700X 8-Core Processor"
+    }
+  ],
+  "workerTargets": {
+    "CPU": 21
+  },
+  "rendererWebBlock": true,
+  "successfulGameplayCalls": 21,
+  "failedOrUnavailable": 0,
+  "meanRerankMs": 2.8651333333332114,
+  "modeChangesOnSameInput": 12,
+  "practiceCompletions": 0,
+  "melodiesSolved": 0,
+  "nextAttemptsAfterPractice": 0,
+  "nextAttemptsSolved": 0,
+  "manualSwitches": 6,
+  "firstRecallByRegion": {},
+  "completedWorkshops": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "firstTransferByRegion": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "workshopCorrections": {},
+  "workshopSuccessAfterCue": 6,
+  "bridge": {
+    "destination": "orchard",
+    "marker": 1,
+    "advice": "tend",
+    "moves": [
+      [
+        "guide",
+        1
+      ],
+      [
+        "wait",
+        1
+      ],
+      [
+        "tend",
+        0
+      ]
+    ],
+    "finished": true
+  },
+  "regions": [
+    "Hampi",
+    "Dholavira",
+    "Alappuzha",
+    "Meghalaya",
+    "Abhaneri",
+    "Konark"
+  ],
+  "recentDecisions": [
+    {
+      "input": "Hampi · How can I remember the order of the beats?",
+      "output": "Trace the rhythm",
+      "source": "OpenVINO · CPU",
+      "ms": 3.5257999999994354,
+      "trip": 7.2999999998137355
+    },
+    {
+      "input": "Hampi · How can I remember the order of the beats?",
+      "output": "Trace the rhythm",
+      "source": "OpenVINO · CPU",
+      "ms": 3.028199999998833,
+      "trip": 3.7000000001862645
+    },
+    {
+      "input": "Hampi · Which animal carving matches this sound?",
+      "output": "Match the carving",
+      "source": "OpenVINO · CPU",
+      "ms": 2.2171999999991385,
+      "trip": 3.2000000001862645
+    },
+    {
+      "input": "Alappuzha · When should I pull the oars?",
+      "output": "Find the downbeat",
+      "source": "OpenVINO · CPU",
+      "ms": 1.885599999999613,
+      "trip": 2.599999999627471
+    },
+    {
+      "input": "Alappuzha · When should I pull the oars?",
+      "output": "Find the downbeat",
+      "source": "OpenVINO · CPU",
+      "ms": 2.9025999999994383,
+      "trip": 3.6000000005587935
+    },
+    {
+      "input": "Alappuzha · How do I follow the singer's call?",
+      "output": "Follow the caller",
+      "source": "OpenVINO · CPU",
+      "ms": 2.31420000000071,
+      "trip": 4.6000000005587935
+    },
+    {
+      "input": "Konark · Which spoke lines up with the shadow?",
+      "output": "Read the shadow",
+      "source": "OpenVINO · CPU",
+      "ms": 4.552499999999782,
+      "trip": 7.5
+    },
+    {
+      "input": "Konark · Which spoke lines up with the shadow?",
+      "output": "Read the shadow",
+      "source": "OpenVINO · CPU",
+      "ms": 1.8593000000000757,
+      "trip": 4
+    },
+    {
+      "input": "Konark · Which side is the sunlight coming from?",
+      "output": "Follow the sun",
+      "source": "OpenVINO · CPU",
+      "ms": 2.301100000000588,
+      "trip": 3.8999999994412065
+    },
+    {
+      "input": "Abhaneri · Where is the water level now?",
+      "output": "Find the waterline",
+      "source": "OpenVINO · CPU",
+      "ms": 2.252200000000812,
+      "trip": 3.2999999998137355
+    },
+    {
+      "input": "Abhaneri · Where is the water level now?",
+      "output": "Find the waterline",
+      "source": "OpenVINO · CPU",
+      "ms": 3.8909999999996217,
+      "trip": 6.599999999627471
+    },
+    {
+      "input": "Abhaneri · How do the stairs connect across the terraces?",
+      "output": "Read the steps",
+      "source": "OpenVINO · CPU",
+      "ms": 2.719999999999345,
+      "trip": 3.5
+    },
+    {
+      "input": "Dholavira · How much water will fit in each tank?",
+      "output": "Read the reservoirs",
+      "source": "OpenVINO · CPU",
+      "ms": 2.759900000000016,
+      "trip": 4.599999999627471
+    },
+    {
+      "input": "Dholavira · How much water will fit in each tank?",
+      "output": "Read the reservoirs",
+      "source": "OpenVINO · CPU",
+      "ms": 2.3464999999996508,
+      "trip": 3.2999999998137355
+    },
+    {
+      "input": "Dholavira · Where does the stream flow?",
+      "output": "Route the stream",
+      "source": "OpenVINO · CPU",
+      "ms": 2.6450999999997293,
+      "trip": 5.6000000005587935
+    }
+  ],
+  "comparison": {
+    "rows": [
+      {
+        "id": 1,
+        "region": 0,
+        "question": "Is that the lion or the peacock?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 2.1473000000000866,
+        "device": "CPU"
+      },
+      {
+        "id": 2,
+        "region": 0,
+        "question": "Which creature is singing here?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 2.371900000000096,
+        "device": "CPU"
+      },
+      {
+        "id": 3,
+        "region": 0,
+        "question": "I can hear a low pitch but can't name the bird",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.968499999999949,
+        "device": "CPU"
+      },
+      {
+        "id": 4,
+        "region": 0,
+        "question": "What carving is making this note?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.7395999999998821,
+        "device": "CPU"
+      },
+      {
+        "id": 5,
+        "region": 0,
+        "question": "How do I link a sound to a picture?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 1,
+        "reversed": 1,
+        "ms": 2.2472999999999956,
+        "device": "CPU"
+      },
+      {
+        "id": 6,
+        "region": 0,
+        "question": "What comes after the first two notes?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.4447000000000116,
+        "device": "CPU"
+      },
+      {
+        "id": 7,
+        "region": 0,
+        "question": "I mix up the middle of the tune",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.2812000000003536,
+        "device": "CPU"
+      },
+      {
+        "id": 8,
+        "region": 0,
+        "question": "Can we go through the pattern more slowly?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.2408000000004904,
+        "device": "CPU"
+      },
+      {
+        "id": 9,
+        "region": 0,
+        "question": "The beats are swapping places",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.339799999999741,
+        "device": "CPU"
+      },
+      {
+        "id": 10,
+        "region": 0,
+        "question": "Which one goes first in the sequence?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.1284999999998035,
+        "device": "CPU"
+      },
+      {
+        "id": 11,
+        "region": 1,
+        "question": "Where does the left channel lead?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.7622000000001208,
+        "device": "CPU"
+      },
+      {
+        "id": 12,
+        "region": 1,
+        "question": "What is the path from the river?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.2250999999996566,
+        "device": "CPU"
+      },
+      {
+        "id": 13,
+        "region": 1,
+        "question": "How can I divert the stream?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.4997999999995955,
+        "device": "CPU"
+      },
+      {
+        "id": 14,
+        "region": 1,
+        "question": "Which inlet feeds this side?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.2757000000001426,
+        "device": "CPU"
+      },
+      {
+        "id": 15,
+        "region": 1,
+        "question": "How do I swap the routes?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.2963999999992666,
+        "device": "CPU"
+      },
+      {
+        "id": 16,
+        "region": 1,
+        "question": "Is there room for all the rain?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.308100000000195,
+        "device": "CPU"
+      },
+      {
+        "id": 17,
+        "region": 1,
+        "question": "What is the storage limit?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.238600000000588,
+        "device": "CPU"
+      },
+      {
+        "id": 18,
+        "region": 1,
+        "question": "Why did the water spill out?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.7485999999998967,
+        "device": "CPU"
+      },
+      {
+        "id": 19,
+        "region": 1,
+        "question": "Which tank still has empty spaces?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.1826000000000931,
+        "device": "CPU"
+      },
+      {
+        "id": 20,
+        "region": 1,
+        "question": "How full is this reservoir?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.0163999999995212,
+        "device": "CPU"
+      },
+      {
+        "id": 21,
+        "region": 2,
+        "question": "What is the lead voice saying?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.2051000000001295,
+        "device": "CPU"
+      },
+      {
+        "id": 22,
+        "region": 2,
+        "question": "Who sings first?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.3895000000002256,
+        "device": "CPU"
+      },
+      {
+        "id": 23,
+        "region": 2,
+        "question": "What does the crew sing back?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.79950000000008,
+        "device": "CPU"
+      },
+      {
+        "id": 24,
+        "region": 2,
+        "question": "How can I recognize the caller?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.2919000000001688,
+        "device": "CPU"
+      },
+      {
+        "id": 25,
+        "region": 2,
+        "question": "I can't tell which part of the song is mine",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 0.9809000000004744,
+        "device": "CPU"
+      },
+      {
+        "id": 26,
+        "region": 2,
+        "question": "Do we row on this beat or the next?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.2397000000000844,
+        "device": "CPU"
+      },
+      {
+        "id": 27,
+        "region": 2,
+        "question": "The oars are out of sync",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.0850000000000364,
+        "device": "CPU"
+      },
+      {
+        "id": 28,
+        "region": 2,
+        "question": "Help me stay in time",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.5502000000005864,
+        "device": "CPU"
+      },
+      {
+        "id": 29,
+        "region": 2,
+        "question": "How do I keep a steady pace?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.0334000000002561,
+        "device": "CPU"
+      },
+      {
+        "id": 30,
+        "region": 2,
+        "question": "When do the paddles hit the water?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.3726000000006024,
+        "device": "CPU"
+      },
+      {
+        "id": 31,
+        "region": 3,
+        "question": "How do I get the tip over the hole?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.0788000000002285,
+        "device": "CPU"
+      },
+      {
+        "id": 32,
+        "region": 3,
+        "question": "Where should new roots grow?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.478900000000067,
+        "device": "CPU"
+      },
+      {
+        "id": 33,
+        "region": 3,
+        "question": "Why is this young strand stuck halfway?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.9903999999996813,
+        "device": "CPU"
+      },
+      {
+        "id": 34,
+        "region": 3,
+        "question": "How does it get to the far bank?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 2.701299999999719,
+        "device": "CPU"
+      },
+      {
+        "id": 35,
+        "region": 3,
+        "question": "Does the gap need a guide?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 2.0956999999998516,
+        "device": "CPU"
+      },
+      {
+        "id": 36,
+        "region": 3,
+        "question": "The crossing looks finished so why return?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.2768999999998414,
+        "device": "CPU"
+      },
+      {
+        "id": 37,
+        "region": 3,
+        "question": "Who looks after the older part?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.4669999999996435,
+        "device": "CPU"
+      },
+      {
+        "id": 38,
+        "region": 3,
+        "question": "What needs attention years later?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.1699999999991633,
+        "device": "CPU"
+      },
+      {
+        "id": 39,
+        "region": 3,
+        "question": "Why repair an existing span?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.1684000000004744,
+        "device": "CPU"
+      },
+      {
+        "id": 40,
+        "region": 3,
+        "question": "How do you maintain living bridges?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.2878000000000611,
+        "device": "CPU"
+      },
+      {
+        "id": 41,
+        "region": 4,
+        "question": "Can I walk straight down this staircase?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.3185000000003129,
+        "device": "CPU"
+      },
+      {
+        "id": 42,
+        "region": 4,
+        "question": "How do I reach the next landing?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 1,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.6656999999995605,
+        "device": "CPU"
+      },
+      {
+        "id": 43,
+        "region": 4,
+        "question": "Do I turn left or right at the terrace?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.6854000000002998,
+        "device": "CPU"
+      },
+      {
+        "id": 44,
+        "region": 4,
+        "question": "Which flights are connected?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 2.295199999999568,
+        "device": "CPU"
+      },
+      {
+        "id": 45,
+        "region": 4,
+        "question": "Where does this zigzag path go?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 2.564100000000508,
+        "device": "CPU"
+      },
+      {
+        "id": 46,
+        "region": 4,
+        "question": "Has the pool risen since yesterday?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.5852999999997337,
+        "device": "CPU"
+      },
+      {
+        "id": 47,
+        "region": 4,
+        "question": "How far has the water fallen?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.8051000000004933,
+        "device": "CPU"
+      },
+      {
+        "id": 48,
+        "region": 4,
+        "question": "What changes in a dry season?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.4093000000002576,
+        "device": "CPU"
+      },
+      {
+        "id": 49,
+        "region": 4,
+        "question": "Which level is wet now?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.332499999999527,
+        "device": "CPU"
+      },
+      {
+        "id": 50,
+        "region": 4,
+        "question": "Where is the blue surface?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.115099999999984,
+        "device": "CPU"
+      },
+      {
+        "id": 51,
+        "region": 5,
+        "question": "Which direction is the light arriving from?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.4803000000001703,
+        "device": "CPU"
+      },
+      {
+        "id": 52,
+        "region": 5,
+        "question": "Show me the position of the sun",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.2089000000005399,
+        "device": "CPU"
+      },
+      {
+        "id": 53,
+        "region": 5,
+        "question": "Where do the rays start?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.434599999999591,
+        "device": "CPU"
+      },
+      {
+        "id": 54,
+        "region": 5,
+        "question": "Which side is lit up?",
+        "label": 0,
+        "signal": 0,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.1579000000001543,
+        "device": "CPU"
+      },
+      {
+        "id": 55,
+        "region": 5,
+        "question": "What changes in the sky?",
+        "label": 0,
+        "signal": 1,
+        "keyword": 0,
+        "model": 0,
+        "reversed": 0,
+        "ms": 1.3179000000000087,
+        "device": "CPU"
+      },
+      {
+        "id": 56,
+        "region": 5,
+        "question": "Where will the dark line end?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.2915000000002692,
+        "device": "CPU"
+      },
+      {
+        "id": 57,
+        "region": 5,
+        "question": "Which spoke should I read?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.4668000000001484,
+        "device": "CPU"
+      },
+      {
+        "id": 58,
+        "region": 5,
+        "question": "Show me the shade on the wheel",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.521600000000035,
+        "device": "CPU"
+      },
+      {
+        "id": 59,
+        "region": 5,
+        "question": "How do I find the opposite side of the dial?",
+        "label": 1,
+        "signal": 0,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.4979000000002998,
+        "device": "CPU"
+      },
+      {
+        "id": 60,
+        "region": 5,
+        "question": "Where does the shadow land?",
+        "label": 1,
+        "signal": 1,
+        "keyword": 1,
+        "model": 1,
+        "reversed": 1,
+        "ms": 1.8572999999996682,
+        "device": "CPU"
+      }
+    ],
+    "summaries": [
+      {
+        "count": 10,
+        "completed": 10,
+        "observed": 5,
+        "keyword": 10,
+        "model": 8,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.5921499999999469,
+        "p95": 2.371900000000096
+      },
+      {
+        "count": 10,
+        "completed": 10,
+        "observed": 5,
+        "keyword": 10,
+        "model": 7,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.2860499999997046,
+        "p95": 1.7622000000001208
+      },
+      {
+        "count": 10,
+        "completed": 10,
+        "observed": 5,
+        "keyword": 10,
+        "model": 10,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.2658000000001266,
+        "p95": 1.79950000000008
+      },
+      {
+        "count": 10,
+        "completed": 10,
+        "observed": 5,
+        "keyword": 10,
+        "model": 9,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.3773999999998523,
+        "p95": 2.701299999999719
+      },
+      {
+        "count": 10,
+        "completed": 10,
+        "observed": 5,
+        "keyword": 9,
+        "model": 10,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.6254999999996471,
+        "p95": 2.564100000000508
+      },
+      {
+        "count": 10,
+        "completed": 10,
+        "observed": 5,
+        "keyword": 10,
+        "model": 10,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.4506999999998698,
+        "p95": 1.8572999999996682
+      },
+      {
+        "count": 60,
+        "completed": 60,
+        "observed": 30,
+        "keyword": 59,
+        "model": 54,
+        "flips": 0,
+        "failures": 0,
+        "median": 1.381050000000414,
+        "p95": 2.295199999999568
+      }
+    ],
+    "devices": "CPU"
+  },
+  "note": "Session observations only. Two synthetic question benchmarks are separate from gameplay. No player questions are exported."
+}

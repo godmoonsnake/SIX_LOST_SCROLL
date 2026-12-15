@@ -1,0 +1,390 @@
+{
+  "cases": [
+    {
+      "region": 0,
+      "question": "Is that the lion or the peacock?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 0,
+      "question": "Which creature is singing here?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 0,
+      "question": "I can hear a low pitch but can't name the bird",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 0,
+      "question": "What carving is making this note?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 0,
+      "question": "How do I link a sound to a picture?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 0,
+      "question": "What comes after the first two notes?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 0,
+      "question": "I mix up the middle of the tune",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 0,
+      "question": "Can we go through the pattern more slowly?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 0,
+      "question": "The beats are swapping places",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 0,
+      "question": "Which one goes first in the sequence?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 1,
+      "question": "Where does the left channel lead?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 1,
+      "question": "What is the path from the river?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 1,
+      "question": "How can I divert the stream?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 1,
+      "question": "Which inlet feeds this side?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 1,
+      "question": "How do I swap the routes?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 1,
+      "question": "Is there room for all the rain?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 1,
+      "question": "What is the storage limit?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 1,
+      "question": "Why did the water spill out?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 1,
+      "question": "Which tank still has empty spaces?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 1,
+      "question": "How full is this reservoir?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 2,
+      "question": "What is the lead voice saying?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 2,
+      "question": "Who sings first?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 2,
+      "question": "What does the crew sing back?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 2,
+      "question": "How can I recognize the caller?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 2,
+      "question": "I can't tell which part of the song is mine",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 2,
+      "question": "Do we row on this beat or the next?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 2,
+      "question": "The oars are out of sync",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 2,
+      "question": "Help me stay in time",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 2,
+      "question": "How do I keep a steady pace?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 2,
+      "question": "When do the paddles hit the water?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 3,
+      "question": "How do I get the tip over the hole?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 3,
+      "question": "Where should new roots grow?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 3,
+      "question": "Why is this young strand stuck halfway?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 3,
+      "question": "How does it get to the far bank?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 3,
+      "question": "Does the gap need a guide?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 3,
+      "question": "The crossing looks finished so why return?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 3,
+      "question": "Who looks after the older part?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 3,
+      "question": "What needs attention years later?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 3,
+      "question": "Why repair an existing span?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 3,
+      "question": "How do you maintain living bridges?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 4,
+      "question": "Can I walk straight down this staircase?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 4,
+      "question": "How do I reach the next landing?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 4,
+      "question": "Do I turn left or right at the terrace?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 4,
+      "question": "Which flights are connected?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 4,
+      "question": "Where does this zigzag path go?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 4,
+      "question": "Has the pool risen since yesterday?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 4,
+      "question": "How far has the water fallen?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 4,
+      "question": "What changes in a dry season?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 4,
+      "question": "Which level is wet now?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 4,
+      "question": "Where is the blue surface?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 5,
+      "question": "Which direction is the light arriving from?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 5,
+      "question": "Show me the position of the sun",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 5,
+      "question": "Where do the rays start?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 5,
+      "question": "Which side is lit up?",
+      "label": 0,
+      "signal": 0
+    },
+    {
+      "region": 5,
+      "question": "What changes in the sky?",
+      "label": 0,
+      "signal": 1
+    },
+    {
+      "region": 5,
+      "question": "Where will the dark line end?",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 5,
+      "question": "Which spoke should I read?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 5,
+      "question": "Show me the shade on the wheel",
+      "label": 1,
+      "signal": 1
+    },
+    {
+      "region": 5,
+      "question": "How do I find the opposite side of the dial?",
+      "label": 1,
+      "signal": 0
+    },
+    {
+      "region": 5,
+      "question": "Where does the shadow land?",
+      "label": 1,
+      "signal": 1
+    }
+  ],
+  "rules": [
+    [
+      "animal|bird|carving|pitch|creature|picture|sound|lion|peacock",
+      "order|beat|sequence|first|tune|pattern|melody|rhythm"
+    ],
+    [
+      "stream|channel|flow|river|inlet|route|path|gate",
+      "storage|overflow|tank|capacity|full|room|empty|fit"
+    ],
+    [
+      "call|sing|voice|song|word",
+      "beat|row|stroke|oar|time|pace|paddle"
+    ],
+    [
+      "new|tip|gap|guide|grow|young|bank",
+      "tend|care|old|maintain|return|repair|finished|existing"
+    ],
+    [
+      "walk|flight|stair|step|connect|turn|path|terrace",
+      "water|surface|pool|level|dry|wet|blue"
+    ],
+    [
+      "light|sun|sky|ray|lit",
+      "shadow|shade|dark|spoke|opposite|dial|wheel"
+    ]
+  ]
+}

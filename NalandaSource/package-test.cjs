@@ -1,0 +1,35 @@
+const fs=require("fs")
+const s=fs.readFileSync(__dirname+'/preview.cjs','utf8')
+const init=s.slice(0,s.indexOf('await w.addScriptTag')).replace("html.split('<script type=\"module\">')[0]+'</head><body></body>'","html").replace("contentType:url.pathname.endsWith('png')?'image/png':'image/webp'","contentType:({'png':'image/png','webp':'image/webp','json':'application/json','wav':'audio/wav','ogg':'audio/ogg'})[url.pathname.split('.').pop()]||'application/octet-stream'")
+const test=`
+w.setDefaultTimeout(9000)
+const wait=ms=>w.waitForTimeout(ms),press=k=>w.keyboard.press(k)
+await wait(1300);await press("Escape");await wait(500)
+console.log(await w.evaluate(()=>document.body.innerText.slice(0,150)))
+await w.evaluate(()=>localStorage.setItem("scrolls.hampi.preview.1",JSON.stringify({stage:"konark",sun:22,version:1,round:3,scroll:true,rivers:true,roots:true,light:true,strings:true,strength:true,mute:true,quiet:false,slow:false,wardrobe:{equipped:"gujarat-lane",gifts:["gujarat","gujarat-lane"]}})))
+await w.reload()
+const click=a=>w.locator('[data-do="'+a+'"]').first().click()
+await click("continue");await wait(1300)
+console.log(await w.evaluate(()=>[document.body.innerText.slice(0,200),JSON.parse(localStorage.getItem("scrolls.hampi.preview.1")).wardrobe]))
+await click("skip");
+await w.waitForSelector("#skyQuest article button");await press("Enter");await wait(800)
+assert.equal(await w.title(),"The Six Lost Scrolls")
+await w.evaluate(()=>window.tick(1))
+const hud=await w.locator("#skyQuest section").innerText()
+console.log(await w.title(),hud)
+assert(!/Keys [0-9]|Jumps [0-9]|Slides [0-9]|[0-9]:[0-9][0-9]/.test(hud))
+assert(/lead/.test(hud))
+const replay=fs.readFileSync("NalandaSource/run-test.cjs","utf8").split("const keys={")[1].split("}")[0]
+const plan=JSON.parse("{"+replay.replace(/([0-9]+):/g,'"$1":')+"}")
+await w.evaluate(keys=>{for(let i=0;i<602;i++){
+ if(keys[i])window.dispatchEvent(new KeyboardEvent("keydown",{code:keys[i]}))
+ window.tick(i*100+1)
+}},plan)
+await w.locator('#skyQuest article button').filter({hasText:"Reunite with Dadu"}).click()
+await wait(1200)
+console.log(await w.evaluate(()=>[document.body.innerText.slice(0,160),JSON.parse(localStorage.getItem("scrolls.hampi.preview.1")).wardrobe]))
+assert.equal(await w.evaluate(()=>JSON.parse(localStorage.getItem("scrolls.hampi.preview.1")).sun),16)
+assert.deepEqual(errors,[])
+`
+eval(init.replace('const html=read(\'index.html\').toString()', 'const html=read("index.html").toString().replaceAll("frame=requestAnimationFrame(loop)","frame=0").replace("function loop(ms)","window.tick=loop;function loop(ms)").replace("renderer.render(scene,camera)","if(time<.2)renderer.render(scene,camera)")')+test+s.slice(s.indexOf('}finally{await browser.close()')))
+

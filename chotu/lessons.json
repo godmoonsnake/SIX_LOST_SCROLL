@@ -1,0 +1,146 @@
+[
+  {
+    "place": "Hampi",
+    "title": "The singing stones",
+    "labels": [
+      "Match the carving",
+      "Trace the rhythm"
+    ],
+    "prompts": [
+      "Which animal carving matches this sound?",
+      "How can I remember the order of the beats?"
+    ],
+    "lines": [
+      "Match each sound to its animal carving. Identify the bird or creature from the pitch of the note.",
+      "Remember the order of the beats. Follow a slow rhythm to repeat the melody in the right sequence."
+    ],
+    "observations": [
+      "The sound and animal did not match.",
+      "The right notes were in a different order."
+    ],
+    "tips": [
+      "Hear the animals one at a time. Watch which pillar shines.",
+      "Trace the sequence of flashes before you play."
+    ]
+  },
+  {
+    "place": "Dholavira",
+    "title": "Save the rains",
+    "labels": [
+      "Route the stream",
+      "Read the reservoirs"
+    ],
+    "prompts": [
+      "Where does the stream flow?",
+      "How much water will fit in each tank?"
+    ],
+    "lines": [
+      "Follow the flow of water along channels. Trace the path from the stream through the gate to the reservoir.",
+      "Check remaining space and capacity in each tank. Count units of stored water to avoid overflow."
+    ],
+    "observations": [
+      "The stream flowed through the wrong channel.",
+      "The tank ran out of space for stored water."
+    ],
+    "tips": [
+      "Trace each stream to the tank it feeds. The gates exchange their paths.",
+      "Count empty spaces in both reservoirs before releasing water."
+    ]
+  },
+  {
+    "place": "Alappuzha",
+    "title": "One boat, one voice",
+    "labels": [
+      "Follow the caller",
+      "Find the downbeat"
+    ],
+    "prompts": [
+      "How do I follow the singer's call?",
+      "When should I pull the oars?"
+    ],
+    "lines": [
+      "Listen to the lead singer. Match the caller's words to the crew's sung response in the boat song.",
+      "Time the rowing stroke. Pull the oars together on the beat of the drum and keep a steady rhythm."
+    ],
+    "observations": [
+      "The crew missed the singer's call.",
+      "The stroke was out of time."
+    ],
+    "tips": [
+      "Look for the call above each stroke. Rest while the singer leads.",
+      "Count the beats in pairs. The rowers pull together on the second beat."
+    ]
+  },
+  {
+    "place": "Meghalaya",
+    "title": "The bridge you leave behind",
+    "labels": [
+      "Trace the tip",
+      "Return next season"
+    ],
+    "prompts": [
+      "Why did the new root stop growing?",
+      "Why care for a bridge that already reaches across?"
+    ],
+    "lines": [
+      "Guide a young root tip across a missing gap. Give new growth a path and time to reach the other bank.",
+      "Keep an existing bridge healthy. Return to maintain and tend older roots after the crossing is complete."
+    ],
+    "observations": [
+      "A young root stopped at a gap.",
+      "An old section needs care."
+    ],
+    "tips": [
+      "Follow the thin green tip. Give the gap a guide, then let time pass.",
+      "Revisit the older span. A gold ring marks where care is due."
+    ]
+  },
+  {
+    "place": "Abhaneri",
+    "title": "Down to the water",
+    "labels": [
+      "Read the steps",
+      "Find the waterline"
+    ],
+    "prompts": [
+      "How do the stairs connect across the terraces?",
+      "Where is the water level now?"
+    ],
+    "lines": [
+      "Trace the stairs and landings between terraces. Follow the zigzag route of connected steps down.",
+      "Locate the pool by checking the changing water level. Find the blue waterline after the dry season."
+    ],
+    "observations": [
+      "The stairway stops before the next terrace.",
+      "The water has moved to a different level."
+    ],
+    "tips": [
+      "Follow one flight down to a landing. The next flight reverses direction.",
+      "Locate the surface of the pool. Stop on the landing closest to the water."
+    ]
+  },
+  {
+    "place": "Konark",
+    "title": "A wheel of light",
+    "labels": [
+      "Follow the sun",
+      "Read the shadow"
+    ],
+    "prompts": [
+      "Which side is the sunlight coming from?",
+      "Which spoke lines up with the shadow?"
+    ],
+    "lines": [
+      "Observe the light source. Locate the sun in the sky and follow the direction of incoming rays.",
+      "Read the shadow on the dial. Find the opposite spoke on the wheel where the dark line falls."
+    ],
+    "observations": [
+      "The direction of the sunlight changed.",
+      "The shadow falls on the opposite spoke."
+    ],
+    "tips": [
+      "Trace a ray from the sun through the wheel’s centre.",
+      "Extend the line away from the light. The shadow points to the far spoke."
+    ]
+  }
+]

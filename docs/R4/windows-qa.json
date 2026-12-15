@@ -1,0 +1,64 @@
+{
+  "errors": [],
+  "console": [],
+  "failed": [],
+  "scenes": [
+    [
+      "dholavira0",
+      "Sound off\nPause Ⅱ\nCHAPTER II ◆ DHOLAVIRA, GUJARAT\n\n“I’m Rukhsana. Two seasonal streams once fed this city. Help me trace the channels before the Colle"
+    ],
+    [
+      "kerala0",
+      "Sound off\nPause Ⅱ\nCHAPTER III ◆ ALAPPUZHA, KERALA\n\n“You hide like a buffalo in a pond. Come out!” Gurukkal Amma laughs. “You want the scroll? Win the "
+    ],
+    [
+      "meghalaya0",
+      "Paused\nResume\nRestart checkpoint\nSettings\nTitle\nQuit"
+    ],
+    [
+      "abhaneri0",
+      "Sound off\nPause Ⅱ\n13 • THE KING CALLS THE SUN\n\nA / D choose a string. W raises it, S lowers it. Each pull also moves linked rings. Match all four gold"
+    ],
+    [
+      "konark0",
+      "Sound off\nPause Ⅱ\n16 • CATCH THE SUN / DAWN\n\nA / D select a mirror. W / S turn it forward or back. Each dial wraps from 8 to 1. Match all three target"
+    ],
+    [
+      "konark14",
+      "Sound off\nPause Ⅱ\nNALANDA • THE SIX SEALS\n\nA / D select a scroll. W / S turn its arrow and spin the next one the opposite way. The last links to the f"
+    ],
+    [
+      "konark19",
+      "Sound off\nPause Ⅱ\nNALANDA / 1 OF 3 • THE STOLEN VOICE\n\nEvery story has a price. Name yours.\n\nMove close. Tap E for Echo, then E again at arm’s reach f"
+    ]
+  ],
+  "checks": [
+    "Start new game",
+    "Hampi wrong sequence and Chotu",
+    "dholavira0 checkpoint",
+    "kerala0 checkpoint",
+    "meghalaya0 checkpoint",
+    "abhaneri0 checkpoint",
+    "konark0 checkpoint",
+    "konark14 checkpoint",
+    "konark19 checkpoint",
+    "Post-fight transition, jump, slide, pause and retry",
+    "Timed run, finish, saved rewards, reunion",
+    "Reload keeper and reunion"
+  ],
+  "initial": "Sound on\nPause Ⅱ\nJOURNAL LANE\n0 / 6 scrolls\nMap M\nJournal Tab\nEmote G\nChotu H\nDadu’s study E\nChotu • Next stop • Hampi in Karnataka",
+  "chotu": "Chotu · You had the right sounds, but their order changed. The first difference was on beat 1. Listen to the pair of sounds around the first change, then hum them back.\n\nAnother approach\nObserveActRecall",
+  "perf": {
+    "pauses": 0,
+    "seconds": 60.00089999999991,
+    "one": true,
+    "two": true,
+    "label": "12 / 12 pages ",
+    "text": "The Last Library\n\nAll three seals are open. Dadu is waiting inside.\n\nKeeper of Dawn outfit equipped • Starweave scarf earned\n12 / 12 pages · 0 stumbles\nFlawless run ✦ Eclipse outfit · Golden Chotu · Dadu’s diary\n\nReunite with DaduDadu’s diaryRun again",
+    "frames": 10799,
+    "fps": 179.98063362382925,
+    "p99": 5.700000000004366,
+    "max": 11.099999999998545,
+    "over50": 0
+  }
+}

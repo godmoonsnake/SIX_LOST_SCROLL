@@ -1,0 +1,25 @@
+{
+  "hash": "2d58956b",
+  "configHash": "db683330",
+  "lockfileHash": "ca719dd8",
+  "browserHash": "aa687c13",
+  "optimized": {
+    "phaser": {
+      "src": "../../phaser/dist/phaser.js",
+      "file": "phaser.js",
+      "fileHash": "9bc33c8c",
+      "needsInterop": true
+    },
+    "three": {
+      "src": "../../three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "1ac40c99",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-Q4AC2O6Z": {
+      "file": "chunk-Q4AC2O6Z.js"
+    }
+  }
+}

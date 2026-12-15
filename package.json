@@ -1,0 +1,18 @@
+{
+  "name": "six-lost-scrolls-nalanda",
+  "version": "1.6.9-r8",
+  "private": true,
+  "scripts": {
+    "build": "node NalandaSource/build.cjs",
+    "test": "node NalandaSource/fps-test.cjs && node NalandaSource/run-test.cjs && node NalandaSource/package-test.cjs && node NalandaSource/wardrobe-test.cjs",
+    "test:windows": "node NalandaSource/release-qa.cjs --final",
+    "test:coach": "node NalandaSource/coach-test.cjs && node NalandaSource/coach-test.cjs --manual",
+    "test:field": "node QA/field-rules.cjs && node QA/broker.cjs && node QA/field-desktop.cjs",
+    "test:campaign": "node QA/campaign/play.cjs",
+    "test:powers": "node QA/powers.cjs",
+    "test:films": "node QA/films.cjs",
+    "test:road": "node QA/road.cjs",
+    "test:desk": "node QA/desk.cjs"
+  },
+  "devDependencies": {"playwright-core": "1.66.0"}
+}

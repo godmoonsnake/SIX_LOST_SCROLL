@@ -1,0 +1,86 @@
+THE SIX LOST SCROLLS
+Nalanda Edition R8  |  Windows 10 or 11, 64-bit
+
+1. Right-click the downloaded ZIP and choose Extract All.
+   Choose a short local path, such as C:\Games.
+2. Open the extracted Six Lost Scrolls folder and double-click Launchpad.exe.
+3. Select Play game for the campaign or Explore AI Experience for the tour.
+
+CINEMATICS
+Start a new game for the 19-second opening. Each region plays a short
+transition on first completion. The closing film follows the reunion.
+Press Esc, Space or Enter, or click Skip. Continue resumes the save.
+
+EXPLORE AI EXPERIENCE   /   ABOUT THREE MINUTES
+The tour opens a separate profile in %LOCALAPPDATA%\Leathmind\ScrollsJudgeR5.
+F6 opens the stops. F7 opens the Heritage Passport. F8 shows Chotu's inspector.
+On a new machine, let the local worker warm up. Use F8 and Test local AI to
+check two preset questions on the current machine. Close the inspector with F8.
+
+1. Hampi. Press R to listen. After the last flash, try 1, 2, 3. Compare
+   Standard and Intel AI on the same attempt. Open Ask Chotu and try both
+   questions. F8 inside practice reveals the input and selected exercise.
+   The actual first melody is 1, 3, 2. A second round starts automatically.
+2. Select Meghalaya in the top bar. Press E and guide the roots through
+   the numbered buds. One route is D, W, S, S, W, D. Select Pass the bridge.
+   Pick Orchard. Guide span 2 and let time pass. Mark span 1, choose Tend
+   here and pass the controls to someone else. They can ask why the bridge
+   needs care and choose Tend on span 1. Try a new layout without hints.
+   Each of the six places in F7 has a workshop and a recall question.
+3. Select Nalanda. Start the run or select Report to see session results.
+   Use New tour to clear the tour statistics. You can switch stops at any time.
+
+Intel AI uses Intel OpenVINO locally, including on compatible AMD CPUs.
+The device shown on a successful call is the selected worker target.
+If the model is unavailable, fixed guidance remains available. The tour
+blocks renderer web requests. Source links may open your external browser.
+F8 also compares 60 authored questions against two simple methods. The examples
+and keyword rules were written together. Use these checks for engineering QA.
+From Report, select Evidence to save an optional local JSON file. It includes
+the processor name and game results. Custom questions are excluded.
+Open Judge Desk.html beside Launchpad.exe in a browser and choose the
+exported JSON to present the results offline. No upload is needed.
+
+Keep Launchpad.exe and the Game folder together. Move the entire folder before
+creating the shortcut. The game runs from this folder without an installer.
+This build is unsigned. Windows may show a publisher warning.
+
+F11 toggles fullscreen. Esc pauses the game.
+Press M in Journal Lane to open Dadu's Atlas. Click a landmark to read its
+journal note. Choose a region and Travel to reach its door. You can
+still visit a locked door from outside.
+Press M within a chapter to check its route. Press P in the atlas for
+powers and rewards. Use Left / Right to browse and Esc to return.
+Campaign stamps unlock Bronze, Jade and Golden trails at 18, 36 and 54.
+Press V during the Collector duel to read Meera's moves. V returns to
+the fight. Q opens the scroll wheel. Both menus pause the duel.
+Learn each power in the region that grants it. In the Collector duel,
+each coloured dot shows a scroll used in the current phase. Use all six
+in one phase to refill stamina and reset cooldowns once.
+The launchpad uses your existing local game profile in
+%LOCALAPPDATA%\Leathmind\Part11Review. Your save is outside this folder.
+The ZIP contains no personal saves. Chotu's local hint files are included.
+
+NALANDA
+After the fight the injured Collector follows Meera to the Last Library.
+The route takes 60 seconds. The standard deadline is 64 seconds. The
+scrolls have no effect here. Each impact costs 1.5 seconds and some of
+your lead. Reach the library before either runs out. Slower pace gives
+extra time and reduces the impact penalty. Retry restarts only the chase.
+Change lanes with Left / Right or A / D. Use Up, W or Space to jump.
+Use Down or S to slide. Press Down in midair to drop quickly into a slide.
+You can also swipe. Collect keys and pages, jump rubble and slide under vines.
+If you miss a required move, complete it before time runs out at the gate.
+Choose Reunite with Dadu to finish the story.
+
+Each completed region unlocks its scarf and outfit in the wardrobe mirror
+in Dadu's study. Finish the run to earn Keeper of Dawn and Starweave.
+Collect all six keys in one run without stumbling to earn Eclipse.
+
+If the launchpad reports a missing file, extract the full ZIP again.
+The launchpad uses Microsoft .NET Framework 4.x. The game needs WebGL 2.
+A direct fallback is Game\SixLostScrolls.exe. Launchpad.exe is recommended
+for the existing save location and offline game settings.
+
+For a five-minute paper version for two players, open Judge Desk.html,
+choose Classroom activity, then Print view.

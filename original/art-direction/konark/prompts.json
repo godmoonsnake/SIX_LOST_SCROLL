@@ -1,0 +1,118 @@
+[
+  {
+    "name": "solar",
+    "refs": [
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Repaint ONLY middle right panel Konark temple and ornate eight-spoke carved stone chariot wheel in golden dawn, match composition, giant wheel centered at 81 percent across and 46 percent down, diameter 62 percent of picture height, stone path at bottom. Remove all mirrors, beams, characters and UI. No visible sun, empty pink sky upper left.",
+    "src": "solar.png",
+    "runtime": "assets/konark/solar.webp"
+  },
+  {
+    "name": "odissi",
+    "refs": [
+      "ref",
+      "turnaround"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. ONE 16:9 game sprite sheet divided into THREE exactly equal vertical thirds edge to edge with no gutters. Like bottom left panel, EACH third shows the same FULL BODY Meera teal tunic gold trim red scarf dark pants black ponytail dancing in front of warm sculpted sandstone Indian temple wall, same size and centered feet visible. LEFT pose one arm above head, other reaching sideways, crouching as reference. MIDDLE pose symmetrical bent elbows and knees in a square stance. RIGHT pose graceful sideways curved body one knee raised and palms together overhead. Three DISTINCT Odissi dance poses, no HUD.",
+    "src": "odissi.png",
+    "runtime": "assets/konark/odissi.webp"
+  },
+  {
+    "name": "rooftops",
+    "refs": [
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Repaint ONLY bottom right panel as full cinematic ENVIRONMENT background. Deep crimson sunset with dramatic storm clouds golden sun at bottom, Indian temple domes on low horizon and distant ocean, open sky throughout, remove ALL foreground platforms, figures, helicopters, debris, paths, hearts and scroll. For scrolling gameplay.",
+    "src": "rooftops.png",
+    "runtime": "assets/konark/rooftops.webp"
+  },
+  {
+    "name": "chopper",
+    "refs": [
+      "ref"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Isolate only the one dark civilian helicopter from bottom-right panel, detailed navy body, amber edge light, cabin with opaque windows, side view facing RIGHT, rotor hub but remove all the long main rotor blades (animated separately). Whole isolated cutout, no sky or beam.",
+    "src": "chopper.png",
+    "runtime": "assets/konark/chopper.webp"
+  },
+  {
+    "name": "steed",
+    "refs": [
+      "ref"
+    ],
+    "alpha": true,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. One isolated beautiful prancing monumental carved sandstone chariot horse statue at Konark Sun Temple with ornate bridle and flat saddle, side profile facing right on a low stone base, warm golden rim lighting. Transparent game sprite only.",
+    "src": "steed.png",
+    "runtime": "assets/konark/steed.webp"
+  },
+  {
+    "name": "guru",
+    "refs": [
+      "turnaround",
+      "ref"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Cinematic dawn at Konark Sun Temple. In medium shot Meera in teal red scarf holding a worn brown journal watches Guru Sanjukta, an Indian woman in her fifties in a traditional white and red Odissi dance costume silver belt and white flower headpiece, demonstrate a beautiful dance pose by carved giant wheel. Warm sea sunrise.",
+    "src": "guru.png",
+    "runtime": "assets/konark/guru.webp"
+  },
+  {
+    "name": "mapsky",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Story cutscene. Beach at twilight. Meera teal tunic red scarf and small black myna bird with yellow beak look up in wonder at a floating ring of SIX golden parchment scrolls, forming a luminous trail of golden light to a silhouette of an ancient red brick university in the sky above the ocean. Only Meera and bird.",
+    "src": "mapsky.png",
+    "runtime": "assets/konark/mapsky.webp"
+  },
+  {
+    "name": "nalanda",
+    "refs": [
+      "turnaround"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Wide symmetrical environment painting, moonlit Nalanda red brick ruins with an ancient ornate sealed arch at dead center, banyan trees, six small lamps, open level plaza across foreground, mysterious golden cracks, blue night and fireflies. No characters.",
+    "src": "nalanda.png",
+    "runtime": "assets/konark/nalanda.webp"
+  },
+  {
+    "name": "library",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Spectacular underground library of ancient palm leaf manuscripts in thousands of niches, carved pillars and gold motes. Story medium closeup confrontation. Meera in teal tunic scarlet scarf faces wealthy sinister Indian Collector man age 55 with slick silver hair black high collar bandhgala gold buttons and trimmed silver beard, smug smile. Behind him Meera's elderly grandfather from reference sits captive, worried.",
+    "src": "library.png",
+    "runtime": "assets/konark/library.webp"
+  },
+  {
+    "name": "reunion",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Warm story closeup Meera in teal tunic scarlet scarf with tears of joy hugging her elderly Indian grandfather exactly as in reference, his eyes closed smiling, little black myna Chotu with yellow beak perched on his shoulder. Golden manuscript library, cheering Indian villagers of many regions with lamps behind them.",
+    "src": "reunion.png",
+    "runtime": "assets/konark/reunion.webp"
+  },
+  {
+    "name": "epilogue",
+    "refs": [
+      "turnaround",
+      "lineup"
+    ],
+    "alpha": false,
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. 16:9 full bleed, no UI, no borders. Final story scene, sunrise at Nalanda red brick university ruins. Meera teal and red scarf in foreground writing in old open brown journal on stone steps, a tiny glowing golden spiral symbol on page, black myna bird yellow beak perched on her shoulder. Scholars students and families entering renovated library in background, bougainvillea. Joyful soft sunlight.",
+    "src": "epilogue.png",
+    "runtime": "assets/konark/epilogue.webp"
+  }
+]

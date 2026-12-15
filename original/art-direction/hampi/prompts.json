@@ -1,0 +1,151 @@
+[
+  {
+    "name": "action",
+    "reference": [
+      "turnaround",
+      "motion"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  A true transparent PNG sprite sheet. Exact regular grid, no lines, no background, no shadows, no labels, no floor or frames. Each cell has ONE centered entire isolated subject contained in its cell with clear empty transparent padding on all sides. Do not crop. Always same Meera with red scarf, black braid, teal gold tunic, tan shoulder bag, dark pants, brown boots in strict side profile facing RIGHT. Consistent proportions and scale. Square 4 columns x 4 rows. Exactly 16 poses. First row relaxed stand, attentive stand, blinking stand, listening. Second row crouched takeoff, long airborne jump, falling feet down, deep crouched landing. Third row hanging from invisible ledge, climbing onto ledge, feet first slide, curled forward roll. Fourth row reach hand forward to press, recoiling hurt, both palms forward emitting sound without effects, joyful fist up."
+  },
+  {
+    "name": "arches",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. True transparent background PNG. Single wide 16:9 standalone architecture layer for parallax. A front elevation of THREE adjacent empty open arches in a long ancient Hampi granite colonnade. Sunlit weathered carved sandstone, blue-green shadows. Four equally spaced thin carved stone columns holding an ornate horizontal lintel of lotus carvings, sparse hanging ivy along top. Perfectly flat bottom alignment, zero perspective. Fully visible object within frame. All space between pillars is EMPTY TRANSPARENT so distant scenery can be shown through, no sky no walls no people no ground."
+  },
+  {
+    "name": "bazaar",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  Single widescreen 16:9 landscape full-bleed background painting, rich intricate details and depth. Straight-on sidescrolling orthographic elevation, no vanishing point along walking direction. Absolutely empty stage, no humans animals birds loose props gameplay objects or UI. Lower 18 percent below walking line will be covered by a separate platform. A glowing peach sunrise along the Tungabhadra river in Hampi. Blue shadowed foreground banana leaves at bottom edges, rustic round boulders in immense stacked formations framing the sides, distant cream gopuram, calm river with coracles and palms catching orange light, abandoned bazaar colonnade in middle distance, open center."
+  },
+  {
+    "name": "cast",
+    "reference": [
+      "lineup"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  A true transparent PNG sprite sheet. Exact regular grid, no lines, no background, no shadows, no labels, no floor or frames. Each cell has ONE centered entire isolated subject contained in its cell with clear empty transparent padding on all sides. Do not crop. Wide landscape 2:1, exact 4 columns x 2 rows, eight sprites. Top row ONLY elderly Venkanna from reference full body standing facing left, idle arms down, speaking smiling mouth open, hand raised demonstrating, pointing left. Lower row ONLY Chotu the Indian common myna bird from reference enlarged to fill each cell, facing right, perched, flying wings up, flying wings down, singing beak open. Exclude Meera."
+  },
+  {
+    "name": "chariot",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  Single widescreen 16:9 landscape full-bleed background painting, rich intricate details and depth. Straight-on sidescrolling orthographic elevation, no vanishing point along walking direction. Absolutely empty stage, no humans animals birds loose props gameplay objects or UI. Lower 18 percent below walking line will be covered by a separate platform. Starlit Hampi Stone Chariot chamber in an open courtyard, side elevation. A luminous deep indigo milky way sky above, ancient gold-lit ornate granite Hampi stone chariot shrine in center directly facing viewer, rectangular carved base with TWO plain dark empty sockets at same height for two large wheels to be installed later. Wheels absent. Framed by temple ruins at edges."
+  },
+  {
+    "name": "corridor",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  Single widescreen 16:9 landscape full-bleed background painting, rich intricate details and depth. Straight-on sidescrolling orthographic elevation, no vanishing point along walking direction. Absolutely empty stage, no humans animals birds loose props gameplay objects or UI. Lower 18 percent below walking line will be covered by a separate platform. An ancient Hampi underground escape corridor. Repeating row of evenly spaced carved orange sandstone pillars, three deep blue shadow arches opening onto a valley and distant sunlit ruins, fiery sconces and smoke, dark carved horizontal frieze. Symmetrical, both edges end in identical half columns for horizontal repeating. No boulder or floor gaps."
+  },
+  {
+    "name": "hall",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  Single widescreen 16:9 landscape full-bleed background painting, rich intricate details and depth. Straight-on sidescrolling orthographic elevation, no vanishing point along walking direction. Absolutely empty stage, no humans animals birds loose props gameplay objects or UI. Lower 18 percent below walking line will be covered by a separate platform. Recreate exactly this reference temple practice hall as clean EMPTY background. Remove girl bird and all four small pillars plus every jewel, glow and particle. Replace central closed door with black open arched recess with carved surrounds. Preserve huge flanking elephant columns, teal shadowed walls, hanging vines and honey light."
+  },
+  {
+    "name": "journal",
+    "reference": [
+      "journal"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Recreate the reference open leather journal as a blank editable UI background. Keep only paper texture, center binding, ornate thin lotus borders, ribbon, leather edges and teal cloth surround. Clean empty parchment across both pages. Remove every illustration and word, all circles and ornaments except border. Landscape 16:9."
+  },
+  {
+    "name": "passage",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  Single widescreen 16:9 landscape full-bleed background painting, rich intricate details and depth. Straight-on sidescrolling orthographic elevation, no vanishing point along walking direction. Absolutely empty stage, no humans animals birds loose props gameplay objects or UI. Lower 18 percent below walking line will be covered by a separate platform. Secret exit sanctuary deep below Hampi in dawn light, narrow carved sandstone vaulted gallery with shafts of teal mist, carved lotus motifs, a dark unlit open rectangular doorway on the right at 76 percent width down to the ground, golden tropical landscape visible through stone arches far left."
+  },
+  {
+    "name": "portraits",
+    "reference": [
+      "lineup"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. True transparent PNG square 2x2 grid with four equal cells and generous padding. Top left isolated expressive head and shoulders portrait of Meera facing right, top right close up wise smiling Venkanna facing left. Bottom left expressive close up of common myna Chotu singing facing right, brown wings, black hood and yellow eye patch. Bottom right a round golden game icon badge embossed with a luminous rolled palm leaf scroll with red tie on teal enamel, detailed lotus rim. Each sprite cleanly separated. No text."
+  },
+  {
+    "name": "relics",
+    "reference": [
+      "hampi",
+      "journal"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  A true transparent PNG sprite sheet. Exact regular grid, no lines, no background, no shadows, no labels, no floor or frames. Each cell has ONE centered entire isolated subject contained in its cell with clear empty transparent padding on all sides. Do not crop. Square 4 columns x 4 rows, 16 isolated game items front view. First row four separate identical entire ornate carved musical pillars exactly like first reference, from lotus top to base, with jewels and animal reliefs in order amber elephant, purple peacock, blue lion, green bull. NO glow. Second row four individual gold relief silhouettes of elephant, peacock, lion, bull. Third row circular carved stone chariot wheel with gold trim and eight spokes, another matching wheel, round wheel hub, round rough orange granite boulder. Fourth row ornate tall rectangular bronze double door, tall cracked stone slab, rolled palm leaf scroll with red tie, ornate brass key."
+  },
+  {
+    "name": "rest",
+    "reference": [
+      "turnaround"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. True transparent background wide 3:2 three columns x two rows, six evenly spaced full body images in a 3x2 sprite grid with padding. Side view Meera looking right, identical costume, size and height, planted boots, same relaxed standing posture as center profile of reference in ALL six frames. Draw a subtle idle breathing animation in sequence, red scarf fluttering gently, head tilts up slightly and down, eyes blink in frame 5. No ground or shadows."
+  },
+  {
+    "name": "run",
+    "reference": [
+      "turnaround",
+      "motion"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  A true transparent PNG sprite sheet. Exact regular grid, no lines, no background, no shadows, no labels, no floor or frames. Each cell has ONE centered entire isolated subject contained in its cell with clear empty transparent padding on all sides. Do not crop. Always same Meera with red scarf, black braid, teal gold tunic, tan shoulder bag, dark pants, brown boots in strict side profile facing RIGHT. Consistent proportions and scale. Landscape 2:1. Exactly 4 columns by 2 rows of equal square cells, EIGHT frames of a single fluid sprint cycle. Top row right foot leading contact, weight down, passing, flight. Bottom row opposite left leg leads contact, down, passing, flight. Alternate arm swing. Scarf flies behind."
+  },
+  {
+    "name": "story",
+    "reference": [
+      "turnaround",
+      "hampi",
+      "lineup"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. One 16:9 landscape sheet of FOUR separate equal 16:9 cinematic illustrations edge-to-edge in a 2x2 grid with no margins. TOP LEFT: at night medieval Nalanda red brick university towers in flames, robed monk rescuing a bundle of six palm leaf scrolls. TOP RIGHT: monsoon lightning Pune study, Meera discovers an old tape recorder by an open leather journal, Chotu the myna by window. BOTTOM LEFT: Hampi sunrise among giant orange boulders and temples, kind elderly Venkanna from third reference showing young Meera the way towards a distant stone chariot. BOTTOM RIGHT: blue night chamber Meera and myna Chotu gazing amazed at floating golden rolled palm leaf scroll with red tie and golden motes against stone chariot. Dramatic expressive cinematic shots."
+  },
+  {
+    "name": "tiles",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": true,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects.  A true transparent PNG sprite sheet. Exact regular grid, no lines, no background, no shadows, no labels, no floor or frames. Each cell has ONE centered entire isolated subject contained in its cell with clear empty transparent padding on all sides. Do not crop. Square, 3 columns by 3 rows equal cells, nine assets. First row three chunky sandstone platform tile blocks with identical ornate ledge top and darker masonry sides below: broken left end, straight middle block, broken right end. Second row horizontal wide stone beam, rubble chunks, lush foreground vine hanging down. Third row single freestanding tall carved stone column, banana plant, low flowering bush with red blossoms. Straight-on side game view."
+  },
+  {
+    "name": "vista",
+    "reference": [
+      "hampi"
+    ],
+    "transparent": false,
+    "prompt": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Landscape 16:9. A pure distant panorama for parallax with luminous honey sunrise sky filling top two thirds, tiny distant layered coral and lilac granite Hampi boulder hills, temples and river silhouettes confined to bottom third. No foreground, no columns, no people or props."
+  },
+  {
+    "name": "scout",
+    "refs": [
+      "lineup"
+    ],
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. Create just one isolated full-body side view game sprite on transparent background. A slim adult male masked scout, member of the Collector's team, in midnight indigo expedition clothes, face covered by dark cloth below sharp eyes, burgundy scarf and bronze belt, dark trousers and leather boots. Holding a small luminous brass lantern out in front at waist level. Unarmed. Facing LEFT in strict side profile, cautious mid stride walking stance. Match illustrative style of the cast. Tall portrait, entire silhouette fully visible, tight crop with padding, no floor or shadow, no other characters.",
+    "tool": "OpenAI built-in image generation"
+  },
+  {
+    "name": "sentinel",
+    "refs": [
+      "hampi"
+    ],
+    "p": "Production illustration for The Six Lost Scrolls, a hand-painted 2D side scrolling Indian adventure. Match the approved reference designs and jewel-toned painterly color and detail. No letters, numbers, text, watermark, UI labels or extraneous objects. A SINGLE isolated huge front-facing magical living rock guardian boss for the practice temple. A monumental sentient carved golden sandstone lion head with glaring luminous turquoise eyes, massive grinning jaw and squared fangs, carved curling mane and a glowing diamond forehead jewel, a few thin cracks of turquoise light. Nonhuman feline face ONLY like an ornate keystone, no body, no objects behind, no neck. Similar to a magnificent traditional Indian carved yali. Fierce, beautiful and friendly enough for kids. Centered perfectly symmetric, fully visible with slight padding all sides, tightly framed square transparent PNG. Match the gold carved stone of the musical pillars.",
+    "tool": "OpenAI built-in image generation"
+  }
+]
